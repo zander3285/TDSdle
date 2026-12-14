@@ -1,0 +1,7704 @@
+{
+  "Evil Elf": {
+    "name": "Evil Elf",
+    "version": "v1.6.0",
+    "hp_values": [
+      1800
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "elf"
+    ],
+    "link": "https://tds.wiki/w/Evil_Elf_(Cold_Ambush)"
+  },
+  "Minigunner": {
+    "name": "Minigunner",
+    "version": "v1.4.2",
+    "hp_values": [
+      30000
+    ],
+    "speed": 2.25,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "puppet",
+      "machine"
+    ],
+    "link": "https://tds.wiki/w/Minigunner_(Pizza_Party)"
+  },
+  "Papa Bread": {
+    "name": "Papa Bread",
+    "version": "v1.11.0",
+    "hp_values": [
+      2000
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "gingerbread"
+    ],
+    "link": "https://tds.wiki/w/Papa_Bread_(Krampus_Frosthold)"
+  },
+  "Fallen Summoner": {
+    "name": "Fallen Summoner",
+    "version": "v1.27.0",
+    "hp_values": [
+      12500,
+      15000,
+      6000
+    ],
+    "speed": 1.5,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "fallen"
+    ],
+    "link": "https://tds.wiki/w/Fallen_Summoner"
+  },
+  "Lunar Titan": {
+    "name": "Lunar Titan",
+    "version": "v2.14.0",
+    "hp_values": [
+      425,
+      850,
+      450,
+      900,
+      1250,
+      2500,
+      1800,
+      3600
+    ],
+    "speed": 2.65,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": 1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Lunar_Titan"
+  },
+  "Cavalry": {
+    "name": "Cavalry",
+    "version": "v1.3.0",
+    "hp_values": [
+      15000
+    ],
+    "speed": 2.25,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie",
+      "cowboy"
+    ],
+    "link": "https://tds.wiki/w/Cavalry"
+  },
+  "Snow Golem": {
+    "name": "Snow Golem",
+    "version": "Overhaul v1.3.0",
+    "hp_values": [
+      600
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "frost",
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Snow_Golem_(Frost_Invasion)"
+  },
+  "Voidling": {
+    "name": "Voidling",
+    "version": "v2.0.0",
+    "hp_values": [
+      2500,
+      2800,
+      300
+    ],
+    "speed": 6,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Voidling"
+  },
+  "Molten Demon": {
+    "name": "Molten Demon",
+    "version": "v1.45.0",
+    "hp_values": [
+      160
+    ],
+    "speed": 5.25,
+    "hidden": 1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "molten"
+    ],
+    "link": "https://tds.wiki/w/Molten_Demon"
+  },
+  "Sack Noob": {
+    "name": "Sack Noob",
+    "version": "v1.83.0a",
+    "hp_values": [
+      40,
+      75,
+      50
+    ],
+    "speed": 2.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "actor",
+      "puppet"
+    ],
+    "link": "https://tds.wiki/w/Sack_Noob"
+  },
+  "Gold Titan": {
+    "name": "Gold Titan",
+    "version": "BETA v1.7.0",
+    "hp_values": [
+      100000
+    ],
+    "speed": 1,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "golden"
+    ],
+    "link": "https://tds.wiki/w/Gold_Titan"
+  },
+  "Exo Follower": {
+    "name": "Exo Follower",
+    "version": "v1.83.0a",
+    "hp_values": [
+      100,
+      140
+    ],
+    "speed": 6.5,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "puppet"
+    ],
+    "link": "https://tds.wiki/w/Exo_Follower"
+  },
+  "Present": {
+    "name": "Present",
+    "version": "v1.11.0",
+    "hp_values": [
+      40
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "frost"
+    ],
+    "link": "https://tds.wiki/w/Present2_(Krampus_Frosthold)"
+  },
+  "Frost Mage": {
+    "name": "Frost Mage",
+    "version": "v1.46.0",
+    "hp_values": [
+      7500,
+      12500
+    ],
+    "speed": 2.2,
+    "hidden": -1,
+    "flying": 1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "frost"
+    ],
+    "link": "https://tds.wiki/w/Frost_Mage"
+  },
+  "Snowman": {
+    "name": "Snowman",
+    "version": "v1.11.0",
+    "hp_values": [
+      45
+    ],
+    "speed": 2.8,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "frost",
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Snowman_(Krampus_Frosthold)"
+  },
+  "Frost Hunter": {
+    "name": "Frost Hunter",
+    "version": "v1.46.0",
+    "hp_values": [
+      10000,
+      8500
+    ],
+    "speed": 5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "frost"
+    ],
+    "link": "https://tds.wiki/w/Frost_Hunter"
+  },
+  "Png Bot": {
+    "name": "Png Bot",
+    "version": "v1.17.2",
+    "hp_values": [
+      260
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "brainrot"
+    ],
+    "link": "https://tds.wiki/w/Png_Bot3"
+  },
+  "Templar": {
+    "name": "Templar",
+    "version": "Release v1.8.0",
+    "hp_values": [
+      6000,
+      2000
+    ],
+    "speed": 2.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Templar"
+  },
+  "Enraged": {
+    "name": "Enraged",
+    "version": "v1.20.0",
+    "hp_values": [
+      60,
+      80,
+      165,
+      125,
+      150,
+      250,
+      60
+    ],
+    "speed": 7.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Enraged"
+  },
+  "Necromancer King": {
+    "name": "Necromancer King",
+    "version": "v1.3.0",
+    "hp_values": [
+      25000,
+      125000
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie",
+      "skeleton"
+    ],
+    "link": "https://tds.wiki/w/Necromancer_King"
+  },
+  "Yeti": {
+    "name": "Yeti",
+    "version": "v1.82.0",
+    "hp_values": [
+      1500
+    ],
+    "speed": 8,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "frost",
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Yeti"
+  },
+  "Mecha-claus": {
+    "name": "Mecha-claus",
+    "version": "v1.6.0",
+    "hp_values": [
+      200000
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "machine"
+    ],
+    "link": "https://tds.wiki/w/Mecha-claus"
+  },
+  "Gingerbread": {
+    "name": "Gingerbread",
+    "version": "v1.11.0",
+    "hp_values": [
+      50
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "gingerbread"
+    ],
+    "link": "https://tds.wiki/w/Gingerbread_(Krampus_Frosthold)"
+  },
+  "Vampire": {
+    "name": "Vampire",
+    "version": "v1.0.0d",
+    "hp_values": [
+      250
+    ],
+    "speed": 2.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Vampire_(Solar_Eclipse)"
+  },
+  "Speedy Elf": {
+    "name": "Speedy Elf",
+    "version": "v1.11.0",
+    "hp_values": [
+      15
+    ],
+    "speed": 5,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "elf"
+    ],
+    "link": "https://tds.wiki/w/Speedy_Elf_(Krampus_Frosthold)"
+  },
+  "Attendee": {
+    "name": "Attendee",
+    "version": "v1.83.0a",
+    "hp_values": [
+      6,
+      8,
+      10
+    ],
+    "speed": 3.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "actor"
+    ],
+    "link": "https://tds.wiki/w/Attendee"
+  },
+  "Performer": {
+    "name": "Performer",
+    "version": "v1.83.0a",
+    "hp_values": [
+      45,
+      70
+    ],
+    "speed": 5,
+    "hidden": -1,
+    "flying": 1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "actor"
+    ],
+    "link": "https://tds.wiki/w/Performer"
+  },
+  "Cursed Knight": {
+    "name": "Cursed Knight",
+    "version": "v1.0.0d",
+    "hp_values": [
+      500
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Cursed_Knight"
+  },
+  "Bat": {
+    "name": "Bat",
+    "version": "v1.0.0d",
+    "hp_values": [
+      100
+    ],
+    "speed": 4.5,
+    "hidden": -1,
+    "flying": 1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Bat_(Solar_Eclipse)"
+  },
+  "Elite Abnormal": {
+    "name": "Elite Abnormal",
+    "version": "v1.45.0",
+    "hp_values": [
+      250,
+      175
+    ],
+    "speed": 3.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Elite_Abnormal"
+  },
+  "Basic Elf": {
+    "name": "Basic Elf",
+    "version": "v1.6.0",
+    "hp_values": [
+      6
+    ],
+    "speed": 3.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "elf"
+    ],
+    "link": "https://tds.wiki/w/Basic_Elf_(Cold_Ambush)"
+  },
+  "Mandragora": {
+    "name": "Mandragora",
+    "version": "v2.0.0",
+    "hp_values": [
+      6500,
+      12000,
+      7000
+    ],
+    "speed": 2.85,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Mandragora"
+  },
+  "Blighted": {
+    "name": "Blighted",
+    "version": "v2.0.0",
+    "hp_values": [
+      4500,
+      5000,
+      4000
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Blighted"
+  },
+  "Elite Soul": {
+    "name": "Elite Soul",
+    "version": "v2.0.0",
+    "hp_values": [
+      20000,
+      25000,
+      10000
+    ],
+    "speed": 4,
+    "hidden": 1,
+    "flying": -1,
+    "ghost": 1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Elite_Soul"
+  },
+  "Frost Ravager": {
+    "name": "Frost Ravager",
+    "version": "Overhaul v1.3.0",
+    "hp_values": [
+      20000
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "frost"
+    ],
+    "link": "https://tds.wiki/w/Frost_Ravager_(Frost_Invasion)"
+  },
+  "Packed Ice": {
+    "name": "Packed Ice",
+    "version": "Overhaul v1.3.0",
+    "hp_values": [
+      250
+    ],
+    "speed": 2.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "frost"
+    ],
+    "link": "https://tds.wiki/w/Packed_Ice_(Frost_Invasion)"
+  },
+  "Soul Stealer": {
+    "name": "Soul Stealer",
+    "version": "v2.0.0",
+    "hp_values": [
+      375000,
+      200000
+    ],
+    "speed": 1.65,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Soul_Stealer"
+  },
+  "Unknown Small": {
+    "name": "Unknown Small",
+    "version": "v1.39.0",
+    "hp_values": [
+      6000,
+      9000,
+      5500
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Unknown_Small"
+  },
+  "Mimic Umbra": {
+    "name": "Mimic Umbra",
+    "version": "v1.4.2",
+    "hp_values": [
+      16000
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "puppet"
+    ],
+    "link": "https://tds.wiki/w/Mimic_Umbra"
+  },
+  "Boomer": {
+    "name": "Boomer",
+    "version": "Release v1.0.0",
+    "hp_values": [
+      3000
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Boomer_(Legacy)"
+  },
+  "Unknown Boss": {
+    "name": "Unknown Boss",
+    "version": "v1.39.0",
+    "hp_values": [
+      27500,
+      32500,
+      15000
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Unknown_Boss"
+  },
+  "Frost Spirit": {
+    "name": "Frost Spirit",
+    "version": "Overhaul v1.3.0",
+    "hp_values": [
+      1000000
+    ],
+    "speed": 1.25,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "frost"
+    ],
+    "link": "https://tds.wiki/w/Frost_Spirit_(Frost_Invasion)"
+  },
+  "Sin": {
+    "name": "Sin",
+    "version": "v1.9.0g",
+    "hp_values": [
+      400,
+      800
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Sin_(Lunar_Overture)"
+  },
+  "Lunar Shard": {
+    "name": "Lunar Shard",
+    "version": "v1.0.0d",
+    "hp_values": [
+      200
+    ],
+    "speed": 4.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Lunar_Shard_(Legacy)"
+  },
+  "Toilet": {
+    "name": "Toilet",
+    "version": "v1.17.2",
+    "hp_values": [
+      16
+    ],
+    "speed": 3.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "brainrot"
+    ],
+    "link": "https://tds.wiki/w/Toilet"
+  },
+  "Marionette": {
+    "name": "Marionette",
+    "version": "v1.9.0l",
+    "hp_values": [
+      75
+    ],
+    "speed": 3.4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "puppet"
+    ],
+    "link": "https://tds.wiki/w/Marionette_(Lunar_Overture)"
+  },
+  "Void Floater": {
+    "name": "Void Floater",
+    "version": "v2.0.0",
+    "hp_values": [
+      750,
+      1250,
+      1500
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": 1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Void_Floater"
+  },
+  "Speedy King": {
+    "name": "Speedy King",
+    "version": "v2.0.0",
+    "hp_values": [
+      3000,
+      3500
+    ],
+    "speed": 6.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Speedy_King"
+  },
+  "Mega Clanker": {
+    "name": "Mega Clanker",
+    "version": "v1.0.0g",
+    "hp_values": [
+      400
+    ],
+    "speed": 2.35,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": 1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Mega_Clanker"
+  },
+  "Void Swordmaster": {
+    "name": "Void Swordmaster",
+    "version": "v2.0.0",
+    "hp_values": [
+      350000,
+      700000,
+      500000
+    ],
+    "speed": 1.75,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Void_Swordmaster"
+  },
+  "Normal Boss": {
+    "name": "Normal Boss",
+    "version": "BETA v1.0.0",
+    "hp_values": [
+      150,
+      180,
+      200,
+      220,
+      400,
+      100,
+      250,
+      180,
+      275,
+      225,
+      500,
+      175,
+      160
+    ],
+    "speed": 2.35,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Normal_Boss"
+  },
+  "Swift": {
+    "name": "Swift",
+    "version": "v2.0.0",
+    "hp_values": [
+      12,
+      24,
+      30
+    ],
+    "speed": 7,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Swift"
+  },
+  "Spotlight": {
+    "name": "Spotlight",
+    "version": "v1.83.0a",
+    "hp_values": [
+      1000,
+      2500,
+      2000
+    ],
+    "speed": 2.5,
+    "hidden": -1,
+    "flying": 1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "actor"
+    ],
+    "link": "https://tds.wiki/w/Spotlight_(Enemy)"
+  },
+  "Sleigh": {
+    "name": "Sleigh",
+    "version": "v1.6.0",
+    "hp_values": [
+      150
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": 1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "elf"
+    ],
+    "link": "https://tds.wiki/w/Sleigh_(Cold_Ambush)"
+  },
+  "Toy Soldier": {
+    "name": "Toy Soldier",
+    "version": "v1.11.0",
+    "hp_values": [
+      100
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "puppet"
+    ],
+    "link": "https://tds.wiki/w/Toy_Soldier_(Krampus_Frosthold)"
+  },
+  "Meteorite": {
+    "name": "Meteorite",
+    "version": "v2.14.0",
+    "hp_values": [
+      375,
+      750,
+      1000,
+      2000,
+      1750,
+      1200,
+      2500
+    ],
+    "speed": 2.65,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Meteorite"
+  },
+  "Molten Warlord": {
+    "name": "Molten Warlord",
+    "version": "v1.45.0",
+    "hp_values": [
+      150000
+    ],
+    "speed": 1.3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "molten"
+    ],
+    "link": "https://tds.wiki/w/Molten_Warlord"
+  },
+  "Tank": {
+    "name": "Tank",
+    "version": "BETA v1.1.0",
+    "hp_values": [
+      6000
+    ],
+    "speed": 6,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Tank"
+  },
+  "Fallen Hero": {
+    "name": "Fallen Hero",
+    "version": "Release v1.0.0",
+    "hp_values": [
+      5000,
+      2000
+    ],
+    "speed": 3.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "fallen"
+    ],
+    "link": "https://tds.wiki/w/Fallen_Hero_(Legacy)"
+  },
+  "Molten Titan": {
+    "name": "Molten Titan",
+    "version": "Release v1.0.0",
+    "hp_values": [
+      3500
+    ],
+    "speed": 1.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "molten"
+    ],
+    "link": "https://tds.wiki/w/Molten_Titan_(Legacy)"
+  },
+  "Frost Necromancer": {
+    "name": "Frost Necromancer",
+    "version": "Overhaul v1.3.0",
+    "hp_values": [
+      35000
+    ],
+    "speed": 1.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "frost"
+    ],
+    "link": "https://tds.wiki/w/Frost_Necromancer_(Frost_Invasion)"
+  },
+  "Grave Digger": {
+    "name": "Grave Digger",
+    "version": "Release v1.0.0",
+    "hp_values": [
+      40000
+    ],
+    "speed": 1,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Grave_Digger_(Legacy)"
+  },
+  "Actor": {
+    "name": "Actor",
+    "version": "v1.9.0l",
+    "hp_values": [
+      2000
+    ],
+    "speed": 2.25,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "actor"
+    ],
+    "link": "https://tds.wiki/w/Actor3_(Lunar_Overture)"
+  },
+  "Molten Hound": {
+    "name": "Molten Hound",
+    "version": "v1.45.0",
+    "hp_values": [
+      500
+    ],
+    "speed": 10,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "molten"
+    ],
+    "link": "https://tds.wiki/w/Molten_Hound"
+  },
+  "Ghoul": {
+    "name": "Ghoul",
+    "version": "v1.20.0",
+    "hp_values": [
+      500
+    ],
+    "speed": 2.25,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Ghoul"
+  },
+  "Dancer": {
+    "name": "Dancer",
+    "version": "v1.83.0a",
+    "hp_values": [
+      1750,
+      3500
+    ],
+    "speed": 3.25,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "actor"
+    ],
+    "link": "https://tds.wiki/w/Dancer"
+  },
+  "Shadow": {
+    "name": "Shadow",
+    "version": "Overhaul v1.0.0",
+    "hp_values": [
+      20
+    ],
+    "speed": 5,
+    "hidden": 1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Shadow"
+  },
+  "Commander": {
+    "name": "Commander",
+    "version": "v1.4.2",
+    "hp_values": [
+      8000
+    ],
+    "speed": 3.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "puppet",
+      "machine"
+    ],
+    "link": "https://tds.wiki/w/Commander_(Pizza_Party)"
+  },
+  "Fallen Guardian": {
+    "name": "Fallen Guardian",
+    "version": "Release v1.0.0",
+    "hp_values": [
+      14000,
+      6000
+    ],
+    "speed": 2.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "fallen"
+    ],
+    "link": "https://tds.wiki/w/Fallen_Guardian_(Legacy)"
+  },
+  "Astral Spore": {
+    "name": "Astral Spore",
+    "version": "v2.15.0",
+    "hp_values": [
+      100,
+      225,
+      110,
+      350,
+      700,
+      175
+    ],
+    "speed": 3.25,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Astral_Spore"
+  },
+  "Huntress": {
+    "name": "Huntress",
+    "version": "v2.14.0",
+    "hp_values": [
+      120,
+      240,
+      425,
+      850,
+      625,
+      1500,
+      925,
+      1850
+    ],
+    "speed": 5.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Huntress"
+  },
+  "Tough Cookie": {
+    "name": "Tough Cookie",
+    "version": "v1.11.0",
+    "hp_values": [
+      250
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "gingerbread"
+    ],
+    "link": "https://tds.wiki/w/Tough_Cookie_(Krampus_Frosthold)"
+  },
+  "Cobalt Guard": {
+    "name": "Cobalt Guard",
+    "version": "v1.9.0b",
+    "hp_values": [
+      800,
+      500
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Cobalt_Guard_(Lunar_Overture)"
+  },
+  "24 Karat": {
+    "name": "24 Karat",
+    "version": "BETA v1.10.0",
+    "hp_values": [
+      1600
+    ],
+    "speed": 5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "golden"
+    ],
+    "link": "https://tds.wiki/w/24_Karat"
+  },
+  "Lunar Servant": {
+    "name": "Lunar Servant",
+    "version": "v1.0.0g",
+    "hp_values": [
+      60000
+    ],
+    "speed": 1.25,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Lunar_Servant"
+  },
+  "The Umbra": {
+    "name": "The Umbra",
+    "version": "v1.0.0g",
+    "hp_values": [
+      1000000
+    ],
+    "speed": 1,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/The_Umbra"
+  },
+  "Chad": {
+    "name": "Chad",
+    "version": "v1.17.2",
+    "hp_values": [
+      80
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "brainrot"
+    ],
+    "link": "https://tds.wiki/w/Chad"
+  },
+  "Living Experiment": {
+    "name": "Living Experiment",
+    "version": "v1.20.0",
+    "hp_values": [
+      2400,
+      3000,
+      1800
+    ],
+    "speed": 2.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Living_Experiment"
+  },
+  "Fleshling": {
+    "name": "Fleshling",
+    "version": "v1.3.0",
+    "hp_values": [
+      350
+    ],
+    "speed": 5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "polluted"
+    ],
+    "link": "https://tds.wiki/w/Fleshling"
+  },
+  "Frozen": {
+    "name": "Frozen",
+    "version": "Overhaul v1.3.0",
+    "hp_values": [
+      25
+    ],
+    "speed": 4.25,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "frost"
+    ],
+    "link": "https://tds.wiki/w/Frozen_(Frost_Invasion)"
+  },
+  "Clown": {
+    "name": "Clown",
+    "version": "v1.9.0g",
+    "hp_values": [
+      1200
+    ],
+    "speed": 2.7,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Clown_(Lunar_Overture)"
+  },
+  "Skeleton": {
+    "name": "Skeleton",
+    "version": "v1.9.0g",
+    "hp_values": [
+      55
+    ],
+    "speed": 3,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "skeleton"
+    ],
+    "link": "https://tds.wiki/w/Skeleton_(Lunar_Overture)"
+  },
+  "Jack Frost": {
+    "name": "Jack Frost",
+    "version": "v1.82.0",
+    "hp_values": [
+      45000
+    ],
+    "speed": 3.25,
+    "hidden": 1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "elf",
+      "frost"
+    ],
+    "link": "https://tds.wiki/w/Jack_Frost"
+  },
+  "Unstable Ice": {
+    "name": "Unstable Ice",
+    "version": "Overhaul v1.3.0",
+    "hp_values": [
+      200
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "frost"
+    ],
+    "link": "https://tds.wiki/w/Unstable_Ice_(Frost_Invasion)"
+  },
+  "Shadow Boss": {
+    "name": "Shadow Boss",
+    "version": "Release v1.0.0",
+    "hp_values": [
+      750,
+      1500
+    ],
+    "speed": 6,
+    "hidden": 1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Shadow_Boss"
+  },
+  "Shotgunner": {
+    "name": "Shotgunner",
+    "version": "v1.4.2",
+    "hp_values": [
+      2250
+    ],
+    "speed": 2.1,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "puppet",
+      "machine"
+    ],
+    "link": "https://tds.wiki/w/Shotgunner_(Pizza_Party)"
+  },
+  "Cursed Horse": {
+    "name": "Cursed Horse",
+    "version": "v1.0.0g",
+    "hp_values": [
+      3000
+    ],
+    "speed": 6,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Cursed_Horse"
+  },
+  "Cookie Guard": {
+    "name": "Cookie Guard",
+    "version": "v1.11.0",
+    "hp_values": [
+      80
+    ],
+    "speed": 6,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "gingerbread"
+    ],
+    "link": "https://tds.wiki/w/Cookie_Guard_(Krampus_Frosthold)"
+  },
+  "Elite Void Rusher": {
+    "name": "Elite Void Rusher",
+    "version": "v2.0.0",
+    "hp_values": [
+      4000,
+      5000,
+      3000
+    ],
+    "speed": 12,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Elite_Void_Rusher"
+  },
+  "Clanker": {
+    "name": "Clanker",
+    "version": "v1.0.0g",
+    "hp_values": [
+      75
+    ],
+    "speed": 2.75,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": 1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Clanker"
+  },
+  "Void Eye": {
+    "name": "Void Eye",
+    "version": "v2.0.0",
+    "hp_values": [
+      15000,
+      20000
+    ],
+    "speed": 0.0001,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Void_Eye"
+  },
+  "Void Reaper": {
+    "name": "Void Reaper",
+    "version": "v2.0.0",
+    "hp_values": [
+      2250,
+      2750
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Void_Reaper"
+  },
+  "Speedy Boss": {
+    "name": "Speedy Boss",
+    "version": "BETA v1.0.1",
+    "hp_values": [
+      1300,
+      4000,
+      2200,
+      2500,
+      3500,
+      4000,
+      6500
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Speedy_Boss"
+  },
+  "Molten Boss": {
+    "name": "Molten Boss",
+    "version": "BETA v1.3.0",
+    "hp_values": [
+      70000
+    ],
+    "speed": 1,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "molten"
+    ],
+    "link": "https://tds.wiki/w/Molten_Boss"
+  },
+  "Fallen Rusher": {
+    "name": "Fallen Rusher",
+    "version": "v1.27.0",
+    "hp_values": [
+      900,
+      800,
+      300
+    ],
+    "speed": 12,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "fallen"
+    ],
+    "link": "https://tds.wiki/w/Fallen_Rusher"
+  },
+  "Speedy": {
+    "name": "Speedy",
+    "version": "BETA v1.0.0",
+    "hp_values": [
+      4,
+      3,
+      6,
+      8,
+      5,
+      6,
+      8,
+      10,
+      12,
+      6
+    ],
+    "speed": 5.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "fallen"
+    ],
+    "link": "https://tds.wiki/w/Speedy"
+  },
+  "Soul": {
+    "name": "Soul",
+    "version": "Overhaul v1.0.0",
+    "hp_values": [
+      2500,
+      3000
+    ],
+    "speed": 7,
+    "hidden": 1,
+    "flying": -1,
+    "ghost": 1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Soul"
+  },
+  "Heavy": {
+    "name": "Heavy",
+    "version": "Release v1.0.0",
+    "hp_values": [
+      45,
+      40,
+      16,
+      60
+    ],
+    "speed": 2.8,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Heavy"
+  },
+  "Hazmat": {
+    "name": "Hazmat",
+    "version": "v1.20.0",
+    "hp_values": [
+      150,
+      175,
+      200,
+      600,
+      180,
+      200,
+      400,
+      250,
+      150
+    ],
+    "speed": 4.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Hazmat"
+  },
+  "Lunar Shield": {
+    "name": "Lunar Shield",
+    "version": "v1.0.0g",
+    "hp_values": [
+      2000
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Lunar_Shield_(Solar_Eclipse)"
+  },
+  "Giant Skeleton": {
+    "name": "Giant Skeleton",
+    "version": "v1.9.0g",
+    "hp_values": [
+      1200
+    ],
+    "speed": 2.2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "skeleton"
+    ],
+    "link": "https://tds.wiki/w/Giant_Skeleton_(Lunar_Overture)"
+  },
+  "Wox the Fox": {
+    "name": "Wox the Fox",
+    "version": "v1.4.2",
+    "hp_values": [
+      450000
+    ],
+    "speed": 0.9,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "machine"
+    ],
+    "link": "https://tds.wiki/w/Wox_the_Fox"
+  },
+  "Snowy": {
+    "name": "Snowy",
+    "version": "Overhaul v1.0.0",
+    "hp_values": [
+      20
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "frost"
+    ],
+    "link": "https://tds.wiki/w/Snowy_(Frost_Invasion)"
+  },
+  "Void Portal": {
+    "name": "Void Portal",
+    "version": "v2.0.0",
+    "hp_values": [
+      6000,
+      8000
+    ],
+    "speed": 0,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Void_Portal"
+  },
+  "Solar Shard": {
+    "name": "Solar Shard",
+    "version": "v2.11.2",
+    "hp_values": [
+      28,
+      25,
+      50,
+      115,
+      225,
+      22,
+      45,
+      60,
+      125
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Solar_Shard"
+  },
+  "Wasterunner": {
+    "name": "Wasterunner",
+    "version": "v1.3.0",
+    "hp_values": [
+      85
+    ],
+    "speed": 7.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "polluted"
+    ],
+    "link": "https://tds.wiki/w/Wasterunner"
+  },
+  "Slow": {
+    "name": "Slow",
+    "version": "BETA v1.0.0",
+    "hp_values": [
+      14,
+      8,
+      18,
+      20,
+      25,
+      30,
+      8,
+      12,
+      14,
+      16,
+      30,
+      18,
+      35,
+      18
+    ],
+    "speed": 2.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Slow"
+  },
+  "Odd": {
+    "name": "Odd",
+    "version": "v2.0.0",
+    "hp_values": [
+      13,
+      17
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Odd"
+  },
+  "Breaker": {
+    "name": "Breaker",
+    "version": "v1.4.0",
+    "hp_values": [
+      150,
+      170,
+      200,
+      250,
+      300,
+      320,
+      500,
+      800,
+      500,
+      350
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Breaker4"
+  },
+  "Comet": {
+    "name": "Comet",
+    "version": "v2.15.0",
+    "hp_values": [
+      175,
+      350,
+      150,
+      300,
+      35,
+      70,
+      200
+    ],
+    "speed": 10,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Comet"
+  },
+  "Hidden Boss": {
+    "name": "Hidden Boss",
+    "version": "BETA v1.0.0",
+    "hp_values": [
+      1500,
+      750,
+      850,
+      1000,
+      450,
+      750,
+      1750,
+      2200,
+      750,
+      450
+    ],
+    "speed": 5,
+    "hidden": 1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Hidden_Boss"
+  },
+  "Ghost Knight": {
+    "name": "Ghost Knight",
+    "version": "v1.0.0d",
+    "hp_values": [
+      500
+    ],
+    "speed": 3,
+    "hidden": 1,
+    "flying": -1,
+    "ghost": 1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Ghost_Knight"
+  },
+  "Fallen King": {
+    "name": "Fallen King",
+    "version": "Release v1.0.0",
+    "hp_values": [
+      150000
+    ],
+    "speed": 1.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "fallen"
+    ],
+    "link": "https://tds.wiki/w/Fallen_King_(Legacy)"
+  },
+  "Fallen Squire": {
+    "name": "Fallen Squire",
+    "version": "v1.27.0",
+    "hp_values": [
+      275,
+      500,
+      300
+    ],
+    "speed": 2.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "fallen"
+    ],
+    "link": "https://tds.wiki/w/Fallen_Squire"
+  },
+  "Nightshade": {
+    "name": "Nightshade",
+    "version": "v2.0.0",
+    "hp_values": [
+      4000,
+      5000,
+      8000
+    ],
+    "speed": 4.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Nightshade"
+  },
+  "Narrator": {
+    "name": "Narrator",
+    "version": "v1.83.0a",
+    "hp_values": [
+      225000,
+      1300000,
+      1250000
+    ],
+    "speed": 0.75,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "god"
+    ],
+    "link": "https://tds.wiki/w/Narrator_(Enemy)"
+  },
+  "Awakened Fallen King": {
+    "name": "Awakened Fallen King",
+    "version": "v1.27.0",
+    "hp_values": [
+      1000000
+    ],
+    "speed": 1.3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "fallen",
+      "god"
+    ],
+    "link": "https://tds.wiki/w/Awakened_Fallen_King"
+  },
+  "Husk": {
+    "name": "Husk",
+    "version": "v1.4.0",
+    "hp_values": [
+      200
+    ],
+    "speed": 6,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Husk"
+  },
+  "Bomber Elf": {
+    "name": "Bomber Elf",
+    "version": "v1.6.0",
+    "hp_values": [
+      40
+    ],
+    "speed": 6,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "elf"
+    ],
+    "link": "https://tds.wiki/w/Bomber_Elf_(Cold_Ambush)"
+  },
+  "Error": {
+    "name": "Error",
+    "version": "Release v1.0.0",
+    "hp_values": [
+      500
+    ],
+    "speed": 10,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "glitch"
+    ],
+    "link": "https://tds.wiki/w/Error"
+  },
+  "Black Hole": {
+    "name": "Black Hole",
+    "version": "v2.16.0",
+    "hp_values": [
+      4000,
+      9000,
+      4750,
+      10000,
+      7500
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Black_Hole"
+  },
+  "Elite Hazmat": {
+    "name": "Elite Hazmat",
+    "version": "v1.45.0",
+    "hp_values": [
+      320,
+      400,
+      250
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Elite_Hazmat"
+  },
+  "Krampus": {
+    "name": "Krampus",
+    "version": "v1.11.0",
+    "hp_values": [
+      400000
+    ],
+    "speed": 0.5,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "god"
+    ],
+    "link": "https://tds.wiki/w/Krampus_(Krampus_Frosthold)"
+  },
+  "Fallen Honor Guard": {
+    "name": "Fallen Honor Guard",
+    "version": "v1.27.0",
+    "hp_values": [
+      100000,
+      75000
+    ],
+    "speed": 0.9,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "fallen"
+    ],
+    "link": "https://tds.wiki/w/Fallen_Honor_Guard"
+  },
+  "Unstable Core": {
+    "name": "Unstable Core",
+    "version": "v2.14.0",
+    "hp_values": [
+      150,
+      375,
+      750,
+      1250,
+      2500,
+      425,
+      850
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Unstable_Core"
+  },
+  "Reaper": {
+    "name": "Reaper",
+    "version": "v1.9.0g",
+    "hp_values": [
+      13000
+    ],
+    "speed": 2.35,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "molten"
+    ],
+    "link": "https://tds.wiki/w/Reaper_(Lunar_Overture)"
+  },
+  "Frostmite": {
+    "name": "Frostmite",
+    "version": "v1.82.0",
+    "hp_values": [
+      80
+    ],
+    "speed": 7,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "frost"
+    ],
+    "link": "https://tds.wiki/w/Frostmite"
+  },
+  "Void Guardian": {
+    "name": "Void Guardian",
+    "version": "v2.0.0",
+    "hp_values": [
+      150000,
+      200000
+    ],
+    "speed": 1.9,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Void_Guardian"
+  },
+  "Fallen Jester": {
+    "name": "Fallen Jester",
+    "version": "v1.27.0",
+    "hp_values": [
+      10000,
+      5000
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "fallen"
+    ],
+    "link": "https://tds.wiki/w/Fallen_Jester"
+  },
+  "Necromancer": {
+    "name": "Necromancer",
+    "version": "BETA v1.0.0",
+    "hp_values": [
+      250
+    ],
+    "speed": 1.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie",
+      "skeleton"
+    ],
+    "link": "https://tds.wiki/w/Necromancer_(Legacy_Enemy)"
+  },
+  "MiniHand": {
+    "name": "MiniHand",
+    "version": "v1.83.0a",
+    "hp_values": [
+      8750,
+      17500,
+      25000
+    ],
+    "speed": 10,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "puppet"
+    ],
+    "link": "https://tds.wiki/w/MiniHand"
+  },
+  "Cold Mist": {
+    "name": "Cold Mist",
+    "version": "Overhaul v1.3.0",
+    "hp_values": [
+      30
+    ],
+    "speed": 3.5,
+    "hidden": 1,
+    "flying": -1,
+    "ghost": 1,
+    "lead": -1,
+    "race": [
+      "frost"
+    ],
+    "link": "https://tds.wiki/w/Cold_Mist_(Frost_Invasion)"
+  },
+  "Warden": {
+    "name": "Warden",
+    "version": "v1.27.0",
+    "hp_values": [
+      10000,
+      25000,
+      67500,
+      4000
+    ],
+    "speed": 3,
+    "hidden": 1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Warden_(Modern_Enemy)"
+  },
+  "Void Trickster": {
+    "name": "Void Trickster",
+    "version": "v2.0.0",
+    "hp_values": [
+      20000
+    ],
+    "speed": 1.9,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Void_Trickster"
+  },
+  "Shivergeist": {
+    "name": "Shivergeist",
+    "version": "v1.82.0",
+    "hp_values": [
+      3750
+    ],
+    "speed": 5.25,
+    "hidden": 1,
+    "flying": -1,
+    "ghost": 1,
+    "lead": -1,
+    "race": [
+      "frost"
+    ],
+    "link": "https://tds.wiki/w/Shivergeist"
+  },
+  "Wraith": {
+    "name": "Wraith",
+    "version": "v1.0.0b",
+    "hp_values": [
+      150
+    ],
+    "speed": 3.5,
+    "hidden": 1,
+    "flying": -1,
+    "ghost": 1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Wraith"
+  },
+  "Elite Phantom": {
+    "name": "Elite Phantom",
+    "version": "v2.0.0",
+    "hp_values": [
+      3250,
+      3500,
+      2000
+    ],
+    "speed": 5,
+    "hidden": 1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Elite_Phantom"
+  },
+  "Metal Toilet": {
+    "name": "Metal Toilet",
+    "version": "v1.17.2",
+    "hp_values": [
+      600
+    ],
+    "speed": 3.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "brainrot"
+    ],
+    "link": "https://tds.wiki/w/Metal_Toilet"
+  },
+  "Monkey": {
+    "name": "Monkey",
+    "version": "v1.4.2",
+    "hp_values": [
+      800
+    ],
+    "speed": 2.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "machine",
+      "puppet"
+    ],
+    "link": "https://tds.wiki/w/Monkey"
+  },
+  "Painter": {
+    "name": "Painter",
+    "version": "v1.83.0a",
+    "hp_values": [
+      10000,
+      30000,
+      20000
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "actor"
+    ],
+    "link": "https://tds.wiki/w/Painter"
+  },
+  "Bolt": {
+    "name": "Bolt",
+    "version": "Release v1.0.0",
+    "hp_values": [
+      125,
+      200,
+      400,
+      65,
+      600,
+      240
+    ],
+    "speed": 9,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Bolt"
+  },
+  "Chained Boss": {
+    "name": "Chained Boss",
+    "version": "BETA v1.3.0",
+    "hp_values": [
+      1800
+    ],
+    "speed": 1.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Chained_Boss"
+  },
+  "Cherub": {
+    "name": "Cherub",
+    "version": "v2.15.0",
+    "hp_values": [
+      70,
+      140,
+      40,
+      80,
+      35,
+      85
+    ],
+    "speed": 5.5,
+    "hidden": -1,
+    "flying": 1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Cherub"
+  },
+  "Void Pike": {
+    "name": "Void Pike",
+    "version": "v2.0.0",
+    "hp_values": [
+      1500,
+      2000,
+      2500
+    ],
+    "speed": 5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": 1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Void_Pike"
+  },
+  "Snow Minion": {
+    "name": "Snow Minion",
+    "version": "Overhaul v1.3.0",
+    "hp_values": [
+      250
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "frost"
+    ],
+    "link": "https://tds.wiki/w/Snow_Minion_(Frost_Invasion)"
+  },
+  "Tanker": {
+    "name": "Tanker",
+    "version": "v1.45.0",
+    "hp_values": [
+      10000,
+      5000,
+      17500
+    ],
+    "speed": 3.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Tanker"
+  },
+  "Fallen Angel": {
+    "name": "Fallen Angel",
+    "version": "v1.27.0",
+    "hp_values": [
+      5000
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": 1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "fallen"
+    ],
+    "link": "https://tds.wiki/w/Fallen_Angel"
+  },
+  "Vindicator": {
+    "name": "Vindicator",
+    "version": "v2.0.0",
+    "hp_values": [
+      50000,
+      65000,
+      80000
+    ],
+    "speed": 2.1,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Vindicator"
+  },
+  "Security": {
+    "name": "Security",
+    "version": "v1.83.0a",
+    "hp_values": [
+      3250,
+      4500,
+      2250
+    ],
+    "speed": 2.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "actor"
+    ],
+    "link": "https://tds.wiki/w/Security"
+  },
+  "Mystery Boss": {
+    "name": "Mystery Boss",
+    "version": "Release v1.11.0",
+    "hp_values": [
+      200,
+      80,
+      160
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "mystery"
+    ],
+    "link": "https://tds.wiki/w/Mystery_Boss"
+  },
+  "Slime": {
+    "name": "Slime",
+    "version": "v1.20.0",
+    "hp_values": [
+      350
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Slime"
+  },
+  "Mandrake": {
+    "name": "Mandrake",
+    "version": "v2.0.0",
+    "hp_values": [
+      100,
+      750,
+      650
+    ],
+    "speed": 4.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Mandrake"
+  },
+  "Deep Freeze": {
+    "name": "Deep Freeze",
+    "version": "Overhaul v1.3.0",
+    "hp_values": [
+      5000
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "frost"
+    ],
+    "link": "https://tds.wiki/w/Deep_Freeze_(Frost_Invasion)"
+  },
+  "Fanatic": {
+    "name": "Fanatic",
+    "version": "v1.83.0a",
+    "hp_values": [
+      8,
+      12
+    ],
+    "speed": 6.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "actor"
+    ],
+    "link": "https://tds.wiki/w/Fanatic"
+  },
+  "Rusher": {
+    "name": "Rusher",
+    "version": "v1.3.0",
+    "hp_values": [
+      2000
+    ],
+    "speed": 12,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Rusher"
+  },
+  "Splitter": {
+    "name": "Splitter",
+    "version": "v1.54.0",
+    "hp_values": [
+      2500,
+      250
+    ],
+    "speed": 5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Splitter"
+  },
+  "Builder": {
+    "name": "Builder",
+    "version": "v1.83.0a",
+    "hp_values": [
+      100,
+      150,
+      200
+    ],
+    "speed": 3.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "puppet"
+    ],
+    "link": "https://tds.wiki/w/Builder"
+  },
+  "Echo of Grief": {
+    "name": "Echo of Grief",
+    "version": "v2.17.0",
+    "hp_values": [
+      45000,
+      135000
+    ],
+    "speed": 1.15,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Echo_of_Grief"
+  },
+  "Nuclear Monster": {
+    "name": "Nuclear Monster",
+    "version": "v1.3.0",
+    "hp_values": [
+      2000000,
+      1500000
+    ],
+    "speed": 1.25,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "polluted"
+    ],
+    "link": "https://tds.wiki/w/Nuclear_Monster"
+  },
+  "Super Mutant": {
+    "name": "Super Mutant",
+    "version": "v1.3.0",
+    "hp_values": [
+      1250
+    ],
+    "speed": 4.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "polluted"
+    ],
+    "link": "https://tds.wiki/w/Super_Mutant"
+  },
+  "Fallen Dreg": {
+    "name": "Fallen Dreg",
+    "version": "v1.67.0",
+    "hp_values": [
+      80,
+      50
+    ],
+    "speed": 4.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "fallen"
+    ],
+    "link": "https://tds.wiki/w/Fallen_Dreg"
+  },
+  "Dark Necromancer": {
+    "name": "Dark Necromancer",
+    "version": "Release v1.0.0",
+    "hp_values": [
+      400
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie",
+      "fallen"
+    ],
+    "link": "https://tds.wiki/w/Dark_Necromancer"
+  },
+  "Elite Molten": {
+    "name": "Elite Molten",
+    "version": "v1.45.0",
+    "hp_values": [
+      1000
+    ],
+    "speed": 4,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "molten"
+    ],
+    "link": "https://tds.wiki/w/Elite_Molten"
+  },
+  "Withered": {
+    "name": "Withered",
+    "version": "v1.39.0",
+    "hp_values": [
+      3000,
+      6000
+    ],
+    "speed": 5.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster",
+      "cowboy"
+    ],
+    "link": "https://tds.wiki/w/Withered_(Hexscape)"
+  },
+  "Wastewalker": {
+    "name": "Wastewalker",
+    "version": "v1.3.0",
+    "hp_values": [
+      70
+    ],
+    "speed": 3.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "polluted"
+    ],
+    "link": "https://tds.wiki/w/Wastewalker"
+  },
+  "Armored Toilet": {
+    "name": "Armored Toilet",
+    "version": "v1.17.2",
+    "hp_values": [
+      280
+    ],
+    "speed": 3.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "brainrot"
+    ],
+    "link": "https://tds.wiki/w/Armored_Toilet"
+  },
+  "Void Titan": {
+    "name": "Void Titan",
+    "version": "v2.0.0",
+    "hp_values": [
+      27500,
+      40000,
+      30000
+    ],
+    "speed": 2.7,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Void_Titan"
+  },
+  "Golden": {
+    "name": "Golden",
+    "version": "BETA v1.7.0",
+    "hp_values": [
+      200
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "golden"
+    ],
+    "link": "https://tds.wiki/w/Golden"
+  },
+  "Pro Streamer": {
+    "name": "Pro Streamer",
+    "version": "v1.17.2",
+    "hp_values": [
+      1500
+    ],
+    "speed": 6,
+    "hidden": 1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "brainrot"
+    ],
+    "link": "https://tds.wiki/w/Pro_Streamer"
+  },
+  "Cursed Guard": {
+    "name": "Cursed Guard",
+    "version": "v1.0.0d",
+    "hp_values": [
+      2400
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Cursed_Guard"
+  },
+  "Knight": {
+    "name": "Knight",
+    "version": "v1.9.0b",
+    "hp_values": [
+      200,
+      160
+    ],
+    "speed": 4.2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "puppet"
+    ],
+    "link": "https://tds.wiki/w/Knight_(Lunar_Overture)"
+  },
+  "Fallen Skeleton": {
+    "name": "Fallen Skeleton",
+    "version": "v1.27.0",
+    "hp_values": [
+      50,
+      40,
+      100
+    ],
+    "speed": 4,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "fallen"
+    ],
+    "link": "https://tds.wiki/w/Fallen_Skeleton"
+  },
+  "Corrupted Fallen": {
+    "name": "Corrupted Fallen",
+    "version": "v1.27.0",
+    "hp_values": [
+      1200,
+      800
+    ],
+    "speed": 7.5,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "fallen"
+    ],
+    "link": "https://tds.wiki/w/Corrupted_Fallen"
+  },
+  "Solar Servant": {
+    "name": "Solar Servant",
+    "version": "v1.0.0g",
+    "hp_values": [
+      80000
+    ],
+    "speed": 1.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Solar_Servant"
+  },
+  "Icarus": {
+    "name": "Icarus",
+    "version": "v2.17.0",
+    "hp_values": [
+      2500,
+      8000,
+      8000
+    ],
+    "speed": 4.25,
+    "hidden": -1,
+    "flying": 1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Icarus"
+  },
+  "Hefty": {
+    "name": "Hefty",
+    "version": "Overhaul v1.0.0",
+    "hp_values": [
+      50,
+      75,
+      45,
+      20
+    ],
+    "speed": 2.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Hefty"
+  },
+  "Frostbane": {
+    "name": "Frostbane",
+    "version": "v1.82.0",
+    "hp_values": [
+      3200,
+      650
+    ],
+    "speed": 3.2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "frost"
+    ],
+    "link": "https://tds.wiki/w/Frostbane"
+  },
+  "Brute": {
+    "name": "Brute",
+    "version": "v1.55.0",
+    "hp_values": [
+      10000,
+      17500,
+      120000,
+      5000,
+      30000
+    ],
+    "speed": 1.1,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Brute"
+  },
+  "Builder Elf": {
+    "name": "Builder Elf",
+    "version": "v1.6.0",
+    "hp_values": [
+      400
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "elf"
+    ],
+    "link": "https://tds.wiki/w/Builder_Elf_(Cold_Ambush)"
+  },
+  "Stunt Man Double": {
+    "name": "Stunt Man Double",
+    "version": "v1.83.0a",
+    "hp_values": [
+      250,
+      360,
+      1100
+    ],
+    "speed": 5.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "actor"
+    ],
+    "link": "https://tds.wiki/w/Stunt_Man_Double"
+  },
+  "Elite Mystery": {
+    "name": "Elite Mystery",
+    "version": "v2.0.0",
+    "hp_values": [
+      2000,
+      4500
+    ],
+    "speed": 4.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature",
+      "mystery"
+    ],
+    "link": "https://tds.wiki/w/Elite_Mystery"
+  },
+  "Producer": {
+    "name": "Producer",
+    "version": "v1.83.0",
+    "hp_values": [
+      75000,
+      275000,
+      250000
+    ],
+    "speed": 1.05,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "actor"
+    ],
+    "link": "https://tds.wiki/w/Producer"
+  },
+  "Super Toxic": {
+    "name": "Super Toxic",
+    "version": "v1.3.0",
+    "hp_values": [
+      85000,
+      5000
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "polluted"
+    ],
+    "link": "https://tds.wiki/w/Super_Toxic"
+  },
+  "Moon Shade": {
+    "name": "Moon Shade",
+    "version": "v2.15.0",
+    "hp_values": [
+      3500,
+      8000,
+      5000,
+      10000,
+      4250,
+      8500,
+      9000
+    ],
+    "speed": 2.35,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Moon_Shade"
+  },
+  "Undead Miner": {
+    "name": "Undead Miner",
+    "version": "v1.3.0",
+    "hp_values": [
+      3500
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Undead_Miner"
+  },
+  "Gunslinger": {
+    "name": "Gunslinger",
+    "version": "v1.4.0",
+    "hp_values": [
+      600000
+    ],
+    "speed": 0.8,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "skeleton",
+      "cowboy"
+    ],
+    "link": "https://tds.wiki/w/Gunslinger"
+  },
+  "Streamer": {
+    "name": "Streamer",
+    "version": "v1.17.2",
+    "hp_values": [
+      36
+    ],
+    "speed": 6,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "brainrot"
+    ],
+    "link": "https://tds.wiki/w/Streamer"
+  },
+  "Fallen Hazmat": {
+    "name": "Fallen Hazmat",
+    "version": "v1.27.0",
+    "hp_values": [
+      400,
+      150
+    ],
+    "speed": 3.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "fallen"
+    ],
+    "link": "https://tds.wiki/w/Fallen_Hazmat"
+  },
+  "Dust": {
+    "name": "Dust",
+    "version": "v2.14.0",
+    "hp_values": [
+      4,
+      9,
+      18,
+      20,
+      40,
+      7,
+      15
+    ],
+    "speed": 5.5,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": 0,
+    "lead": -1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Dust_(Solar_Requiem)"
+  },
+  "Armored": {
+    "name": "Armored",
+    "version": "v1.14.0",
+    "hp_values": [
+      70,
+      100,
+      200,
+      60,
+      40,
+      60,
+      75,
+      160,
+      150,
+      175,
+      300,
+      350,
+      60
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Armored"
+  },
+  "Elite Lead": {
+    "name": "Elite Lead",
+    "version": "v2.0.0",
+    "hp_values": [
+      400,
+      650,
+      600
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": 1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Elite_Lead"
+  },
+  "Molten Mech": {
+    "name": "Molten Mech",
+    "version": "v1.45.0",
+    "hp_values": [
+      1800,
+      2500,
+      2000
+    ],
+    "speed": 8,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "machine",
+      "molten"
+    ],
+    "link": "https://tds.wiki/w/Molten_Mech"
+  },
+  "Fallen Shield": {
+    "name": "Fallen Shield",
+    "version": "v1.27.0",
+    "hp_values": [
+      15000,
+      12500
+    ],
+    "speed": 1.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "fallen"
+    ],
+    "link": "https://tds.wiki/w/Fallen_Shield"
+  },
+  "Frost Invader": {
+    "name": "Frost Invader",
+    "version": "Overhaul v1.3.0",
+    "hp_values": [
+      3000
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "frost"
+    ],
+    "link": "https://tds.wiki/w/Frost_Invader_(Frost_Invasion)"
+  },
+  "Gatekeeper": {
+    "name": "Gatekeeper",
+    "version": "v1.6.0",
+    "hp_values": [
+      35000
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "elf"
+    ],
+    "link": "https://tds.wiki/w/Gatekeeper_(Cold_Ambush)"
+  },
+  "Siege Engine": {
+    "name": "Siege Engine",
+    "version": "v1.46.0",
+    "hp_values": [
+      0,
+      50000
+    ],
+    "speed": 0,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "machine"
+    ],
+    "link": "https://tds.wiki/w/Siege_Engine"
+  },
+  "Possessed Armor": {
+    "name": "Possessed Armor",
+    "version": "v1.27.0",
+    "hp_values": [
+      1500,
+      450,
+      1250
+    ],
+    "speed": 3.5,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster",
+      "fallen"
+    ],
+    "link": "https://tds.wiki/w/Possessed_Armor"
+  },
+  "Frost Champion": {
+    "name": "Frost Champion",
+    "version": "v2.8.0",
+    "hp_values": [
+      100000
+    ],
+    "speed": 2.15,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "frost"
+    ],
+    "link": "https://tds.wiki/w/Frost_Champion"
+  },
+  "Circuit": {
+    "name": "Circuit",
+    "version": "v1.3.0",
+    "hp_values": [
+      2500,
+      1000
+    ],
+    "speed": 5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "polluted"
+    ],
+    "link": "https://tds.wiki/w/Circuit_(Polluted_Wasteland_II)"
+  },
+  "Cursed Skeleton": {
+    "name": "Cursed Skeleton",
+    "version": "v1.3.0",
+    "hp_values": [
+      400,
+      150,
+      1250
+    ],
+    "speed": 5.5,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "skeleton"
+    ],
+    "link": "https://tds.wiki/w/Cursed_Skeleton"
+  },
+  "Wormhole": {
+    "name": "Wormhole",
+    "version": "v2.17.0",
+    "hp_values": [
+      10000,
+      20000
+    ],
+    "speed": 0,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Wormhole"
+  },
+  "Hidden": {
+    "name": "Hidden",
+    "version": "BETA v1.0.0",
+    "hp_values": [
+      8,
+      15,
+      24,
+      25,
+      30,
+      35,
+      20,
+      15,
+      40,
+      75,
+      100,
+      20,
+      15
+    ],
+    "speed": 4,
+    "hidden": 1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Hidden"
+  },
+  "Molten Executioner": {
+    "name": "Molten Executioner",
+    "version": "v1.45.0",
+    "hp_values": [
+      27500
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "molten"
+    ],
+    "link": "https://tds.wiki/w/Molten_Executioner"
+  },
+  "Mystery Summoner": {
+    "name": "Mystery Summoner",
+    "version": "BETA v1.6.2",
+    "hp_values": [
+      3000
+    ],
+    "speed": 1.25,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie",
+      "mystery"
+    ],
+    "link": "https://tds.wiki/w/Mystery_Summoner"
+  },
+  "Molten Necromancer": {
+    "name": "Molten Necromancer",
+    "version": "v1.45.0",
+    "hp_values": [
+      1750,
+      900
+    ],
+    "speed": 3.5,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "molten"
+    ],
+    "link": "https://tds.wiki/w/Molten_Necromancer"
+  },
+  "Conjurer": {
+    "name": "Conjurer",
+    "version": "v1.38.0",
+    "hp_values": [
+      4000,
+      7000,
+      5000,
+      10000
+    ],
+    "speed": 2.5,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster",
+      "cowboy"
+    ],
+    "link": "https://tds.wiki/w/Conjurer_(Hexscape)"
+  },
+  "Heavy Voidling": {
+    "name": "Heavy Voidling",
+    "version": "v2.0.0",
+    "hp_values": [
+      40000
+    ],
+    "speed": 6.5,
+    "hidden": -1,
+    "flying": 1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Heavy_Voidling"
+  },
+  "Lurker": {
+    "name": "Lurker",
+    "version": "v1.54.0",
+    "hp_values": [
+      400
+    ],
+    "speed": 4,
+    "hidden": 1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "polluted"
+    ],
+    "link": "https://tds.wiki/w/Lurker"
+  },
+  "Citizen Plush": {
+    "name": "Citizen Plush",
+    "version": "v1.9.0b",
+    "hp_values": [
+      120,
+      100
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "puppet"
+    ],
+    "link": "https://tds.wiki/w/Citizen_Plush_(Lunar_Overture)"
+  },
+  "Gold Guard": {
+    "name": "Gold Guard",
+    "version": "Release v1.0.0",
+    "hp_values": [
+      9000
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "golden"
+    ],
+    "link": "https://tds.wiki/w/Gold_Guard"
+  },
+  "Ripped Elf": {
+    "name": "Ripped Elf",
+    "version": "v1.11.0",
+    "hp_values": [
+      2500
+    ],
+    "speed": 1,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "elf"
+    ],
+    "link": "https://tds.wiki/w/Ripped_Elf_(Krampus_Frosthold)"
+  },
+  "Hazardous": {
+    "name": "Hazardous",
+    "version": "v1.3.0",
+    "hp_values": [
+      200
+    ],
+    "speed": 4.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "polluted"
+    ],
+    "link": "https://tds.wiki/w/Hazardous"
+  },
+  "Failed Experiment": {
+    "name": "Failed Experiment",
+    "version": "v1.20.0",
+    "hp_values": [
+      9000,
+      4000,
+      2500
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Failed_Experiment"
+  },
+  "Spectator": {
+    "name": "Spectator",
+    "version": "v1.83.0a",
+    "hp_values": [
+      600,
+      825,
+      450
+    ],
+    "speed": 4.5,
+    "hidden": 1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "actor"
+    ],
+    "link": "https://tds.wiki/w/Spectator"
+  },
+  "Healing Beacon": {
+    "name": "Healing Beacon",
+    "version": "v2.0.0",
+    "hp_values": [
+      1
+    ],
+    "speed": 20,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "frost"
+    ],
+    "link": "https://tds.wiki/w/Healing_Beacon"
+  },
+  "Fallen Necromancer": {
+    "name": "Fallen Necromancer",
+    "version": "v1.27.0",
+    "hp_values": [
+      3000,
+      1350,
+      2800,
+      500
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "fallen"
+    ],
+    "link": "https://tds.wiki/w/Fallen_Necromancer"
+  },
+  "Executioner": {
+    "name": "Executioner",
+    "version": "v1.9.0b",
+    "hp_values": [
+      20000,
+      7000
+    ],
+    "speed": 1,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "puppet",
+      "actor"
+    ],
+    "link": "https://tds.wiki/w/Executioner_(Lunar_Overture)"
+  },
+  "Frost Undead": {
+    "name": "Frost Undead",
+    "version": "v1.46.0",
+    "hp_values": [
+      1200,
+      2800
+    ],
+    "speed": 7,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "frost"
+    ],
+    "link": "https://tds.wiki/w/Frost_Undead"
+  },
+  "Necrotic Skeleton": {
+    "name": "Necrotic Skeleton",
+    "version": "v1.27.0",
+    "hp_values": [
+      1400,
+      1500,
+      1250
+    ],
+    "speed": 6,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "skeleton",
+      "fallen"
+    ],
+    "link": "https://tds.wiki/w/Necrotic_Skeleton"
+  },
+  "Voodoo Doll": {
+    "name": "Voodoo Doll",
+    "version": "v1.9.0l",
+    "hp_values": [
+      150
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": 1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "puppet"
+    ],
+    "link": "https://tds.wiki/w/Voodoo_Doll_(Lunar_Overture)"
+  },
+  "Giant Boss": {
+    "name": "Giant Boss",
+    "version": "Release v1.0.0",
+    "hp_values": [
+      12500,
+      9000,
+      2000,
+      4000
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Giant_Boss"
+  },
+  "Molten Golem": {
+    "name": "Molten Golem",
+    "version": "v1.45.0",
+    "hp_values": [
+      2750
+    ],
+    "speed": 2,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "molten"
+    ],
+    "link": "https://tds.wiki/w/Molten_Golem"
+  },
+  "Glitch": {
+    "name": "Glitch",
+    "version": "Release v1.0.0",
+    "hp_values": [
+      200,
+      400
+    ],
+    "speed": 12,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "glitch"
+    ],
+    "link": "https://tds.wiki/w/Glitch"
+  },
+  "Fallen Seraph": {
+    "name": "Fallen Seraph",
+    "version": "v1.27.0",
+    "hp_values": [
+      250
+    ],
+    "speed": 4.5,
+    "hidden": -1,
+    "flying": 1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "fallen"
+    ],
+    "link": "https://tds.wiki/w/Fallen_Seraph"
+  },
+  "Normal": {
+    "name": "Normal",
+    "version": "BETA v1.0.0",
+    "hp_values": [
+      2,
+      4,
+      5,
+      6,
+      4,
+      6,
+      8,
+      10,
+      12,
+      6
+    ],
+    "speed": 2.7,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Normal"
+  },
+  "Corpse": {
+    "name": "Corpse",
+    "version": "v1.45.0",
+    "hp_values": [
+      75
+    ],
+    "speed": 0,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "molten"
+    ],
+    "link": "https://tds.wiki/w/Corpse_(Enemy)"
+  },
+  "Brick Man": {
+    "name": "Brick Man",
+    "version": "v1.17.2",
+    "hp_values": [
+      120,
+      100
+    ],
+    "speed": 4.35,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "brainrot"
+    ],
+    "link": "https://tds.wiki/w/Brick_Man"
+  },
+  "Stunt Man": {
+    "name": "Stunt Man",
+    "version": "v1.83.0a",
+    "hp_values": [
+      500,
+      740,
+      1100
+    ],
+    "speed": 5.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "actor"
+    ],
+    "link": "https://tds.wiki/w/Stunt_Man"
+  },
+  "Slow King": {
+    "name": "Slow King",
+    "version": "v2.0.0",
+    "hp_values": [
+      12000,
+      14000,
+      10000
+    ],
+    "speed": 2.85,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Slow_King"
+  },
+  "Void Cultist": {
+    "name": "Void Cultist",
+    "version": "v2.0.0",
+    "hp_values": [
+      15000,
+      20000
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Void_Cultist"
+  },
+  "Trailblazer": {
+    "name": "Trailblazer",
+    "version": "v2.14.0",
+    "hp_values": [
+      400,
+      800,
+      1600,
+      1875,
+      4250,
+      3500,
+      10000
+    ],
+    "speed": 6.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Trailblazer"
+  },
+  "Crystalian": {
+    "name": "Crystalian",
+    "version": "v2.0.0",
+    "hp_values": [
+      40000,
+      10000
+    ],
+    "speed": 2.6,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Crystalian"
+  },
+  "Ghost": {
+    "name": "Ghost",
+    "version": "v1.0.0b",
+    "hp_values": [
+      100
+    ],
+    "speed": 3,
+    "hidden": 1,
+    "flying": -1,
+    "ghost": 1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Ghost_(Solar_Eclipse)"
+  },
+  "Amalgamation": {
+    "name": "Amalgamation",
+    "version": "v1.3.0",
+    "hp_values": [
+      15000
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "polluted"
+    ],
+    "link": "https://tds.wiki/w/Amalgamation"
+  },
+  "Void Keeper": {
+    "name": "Void Keeper",
+    "version": "v2.0.0",
+    "hp_values": [
+      100000,
+      40000,
+      30000
+    ],
+    "speed": 2.25,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Void_Keeper"
+  },
+  "Void Knight": {
+    "name": "Void Knight",
+    "version": "v2.0.0",
+    "hp_values": [
+      75000,
+      90000,
+      25000
+    ],
+    "speed": 2.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Void_Knight"
+  },
+  "Lead": {
+    "name": "Lead",
+    "version": "v2.0.0",
+    "hp_values": [
+      30,
+      80
+    ],
+    "speed": 3.2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": 1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Lead"
+  },
+  "Artemis": {
+    "name": "Artemis",
+    "version": "v2.16.0",
+    "hp_values": [
+      10000,
+      22500,
+      3300,
+      6600,
+      20000
+    ],
+    "speed": 3.3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Artemis"
+  },
+  "Extra A": {
+    "name": "Extra A",
+    "version": "v1.83.0a",
+    "hp_values": [
+      15,
+      25,
+      30
+    ],
+    "speed": 5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "actor"
+    ],
+    "link": "https://tds.wiki/w/Extra_A"
+  },
+  "Exo Guard": {
+    "name": "Exo Guard",
+    "version": "v1.83.0a",
+    "hp_values": [
+      850,
+      1500
+    ],
+    "speed": 2.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "actor"
+    ],
+    "link": "https://tds.wiki/w/Exo_Guard"
+  },
+  "Fallen": {
+    "name": "Fallen",
+    "version": "Release v1.0.0",
+    "hp_values": [
+      180,
+      300,
+      250,
+      300
+    ],
+    "speed": 7.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "fallen"
+    ],
+    "link": "https://tds.wiki/w/Fallen"
+  },
+  "Frost Mystery": {
+    "name": "Frost Mystery",
+    "version": "Overhaul v1.3.0",
+    "hp_values": [
+      50
+    ],
+    "speed": 5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "frost",
+      "mystery"
+    ],
+    "link": "https://tds.wiki/w/Frost_Mystery_(Frost_Invasion)"
+  },
+  "Reaver": {
+    "name": "Reaver",
+    "version": "v1.20.0",
+    "hp_values": [
+      200
+    ],
+    "speed": 4,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Reaver"
+  },
+  "Flare": {
+    "name": "Flare",
+    "version": "v1.0.0g",
+    "hp_values": [
+      800
+    ],
+    "speed": 5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Flare"
+  },
+  "Summoner Boss": {
+    "name": "Summoner Boss",
+    "version": "Release v1.0.0",
+    "hp_values": [
+      8000
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "mystery",
+      "fallen"
+    ],
+    "link": "https://tds.wiki/w/Summoner_Boss"
+  },
+  "Projector": {
+    "name": "Projector",
+    "version": "v1.83.0a",
+    "hp_values": [
+      15000,
+      35000,
+      30000
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "actor"
+    ],
+    "link": "https://tds.wiki/w/Projector"
+  },
+  "Bulwark": {
+    "name": "Bulwark",
+    "version": "v1.45.0",
+    "hp_values": [
+      6000
+    ],
+    "speed": 2.25,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "molten"
+    ],
+    "link": "https://tds.wiki/w/Bulwark"
+  },
+  "Void Caster": {
+    "name": "Void Caster",
+    "version": "V2.0.0",
+    "hp_values": [
+      650000
+    ],
+    "speed": 1.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature",
+      "god"
+    ],
+    "link": "https://tds.wiki/w/Void_Caster"
+  },
+  "Mega Frost Mystery": {
+    "name": "Mega Frost Mystery",
+    "version": "v1.82.0",
+    "hp_values": [
+      3500,
+      600
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "frost",
+      "mystery"
+    ],
+    "link": "https://tds.wiki/w/Mega_Frost_Mystery"
+  },
+  "Abnormal": {
+    "name": "Abnormal",
+    "version": "Release v1.0.0",
+    "hp_values": [
+      8,
+      6,
+      10
+    ],
+    "speed": 3.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Abnormal"
+  },
+  "Quick": {
+    "name": "Quick",
+    "version": "Release v1.0.0",
+    "hp_values": [
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "speed": 6.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Quick"
+  },
+  "Abomination": {
+    "name": "Abomination",
+    "version": "v1.3.0",
+    "hp_values": [
+      25000,
+      6000
+    ],
+    "speed": 8.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "polluted"
+    ],
+    "link": "https://tds.wiki/w/Abomination"
+  },
+  "Extra D": {
+    "name": "Extra D",
+    "version": "v1.83.0a",
+    "hp_values": [
+      1000,
+      1600,
+      300
+    ],
+    "speed": 4.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "actor"
+    ],
+    "link": "https://tds.wiki/w/Extra_D"
+  },
+  "Abnormal Boss": {
+    "name": "Abnormal Boss",
+    "version": "Release v1.0.0",
+    "hp_values": [
+      175,
+      250
+    ],
+    "speed": 2.6,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Abnormal_Boss"
+  },
+  "Void Brute": {
+    "name": "Void Brute",
+    "version": "v2.0.0",
+    "hp_values": [
+      60000,
+      80000,
+      50000
+    ],
+    "speed": 1.9,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Void_Brute"
+  },
+  "Extra B": {
+    "name": "Extra B",
+    "version": "v1.83.0a",
+    "hp_values": [
+      60,
+      100
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "actor"
+    ],
+    "link": "https://tds.wiki/w/Extra_B"
+  },
+  "Void Reaver": {
+    "name": "Void Reaver",
+    "version": "v2.0.0",
+    "hp_values": [
+      1200000
+    ],
+    "speed": 0.85,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Void_Reaver"
+  },
+  "Toxic": {
+    "name": "Toxic",
+    "version": "v1.3.0",
+    "hp_values": [
+      1000,
+      100
+    ],
+    "speed": 6,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "polluted"
+    ],
+    "link": "https://tds.wiki/w/Toxic"
+  },
+  "Fallen Tank": {
+    "name": "Fallen Tank",
+    "version": "v1.27.0",
+    "hp_values": [
+      22500,
+      6000,
+      3500,
+      4000
+    ],
+    "speed": 7.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "fallen"
+    ],
+    "link": "https://tds.wiki/w/Fallen_Tank"
+  },
+  "Toilet Boss": {
+    "name": "Toilet Boss",
+    "version": "v1.17.2",
+    "hp_values": [
+      150000
+    ],
+    "speed": 0.75,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "brainrot"
+    ],
+    "link": "https://tds.wiki/w/Toilet_Boss"
+  },
+  "Molten": {
+    "name": "Molten",
+    "version": "BETA v1.0.0",
+    "hp_values": [
+      90
+    ],
+    "speed": 3.75,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "molten"
+    ],
+    "link": "https://tds.wiki/w/Molten"
+  },
+  "Split": {
+    "name": "Split",
+    "version": "v1.54.0",
+    "hp_values": [
+      1250,
+      250
+    ],
+    "speed": 6.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "polluted"
+    ],
+    "link": "https://tds.wiki/w/Split"
+  },
+  "Sock Puppet": {
+    "name": "Sock Puppet",
+    "version": "v1.9.0l",
+    "hp_values": [
+      2000
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "puppet"
+    ],
+    "link": "https://tds.wiki/w/Sock_Puppet_(Lunar_Overture)"
+  },
+  "Stereo Man": {
+    "name": "Stereo Man",
+    "version": "v1.83.0a",
+    "hp_values": [
+      2500,
+      5000
+    ],
+    "speed": 3.25,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "actor"
+    ],
+    "link": "https://tds.wiki/w/Stereo_Man"
+  },
+  "Frost Hero": {
+    "name": "Frost Hero",
+    "version": "Overhaul v1.3.0",
+    "hp_values": [
+      80000
+    ],
+    "speed": 1.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "frost"
+    ],
+    "link": "https://tds.wiki/w/Frost_Hero_(Frost_Invasion)"
+  },
+  "Pike": {
+    "name": "Pike",
+    "version": "v1.0.0d",
+    "hp_values": [
+      70
+    ],
+    "speed": 2.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Pike"
+  },
+  "Demon": {
+    "name": "Demon",
+    "version": "v1.9.0g",
+    "hp_values": [
+      3500,
+      1750
+    ],
+    "speed": 2.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Demon_(Lunar_Overture)"
+  },
+  "Fallen Giant": {
+    "name": "Fallen Giant",
+    "version": "v1.27.0",
+    "hp_values": [
+      4000,
+      2500,
+      2000
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "fallen"
+    ],
+    "link": "https://tds.wiki/w/Fallen_Giant"
+  },
+  "Slow Boss": {
+    "name": "Slow Boss",
+    "version": "BETA v1.0.0",
+    "hp_values": [
+      1400,
+      3000,
+      1600,
+      2000,
+      1000,
+      1600,
+      2500,
+      6000,
+      2000
+    ],
+    "speed": 1.9,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Slow_Boss"
+  },
+  "Goo": {
+    "name": "Goo",
+    "version": "v1.3.0",
+    "hp_values": [
+      1500
+    ],
+    "speed": 9,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Goo"
+  },
+  "Megatron Toilet": {
+    "name": "Megatron Toilet",
+    "version": "v1.17.2",
+    "hp_values": [
+      2500,
+      8000
+    ],
+    "speed": 2.25,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "brainrot"
+    ],
+    "link": "https://tds.wiki/w/Megatron_Toilet"
+  },
+  "Ninja Toilet": {
+    "name": "Ninja Toilet",
+    "version": "v1.17.2",
+    "hp_values": [
+      100
+    ],
+    "speed": 4.5,
+    "hidden": 1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "brainrot"
+    ],
+    "link": "https://tds.wiki/w/Ninja_Toilet"
+  },
+  "Patient Zero": {
+    "name": "Patient Zero",
+    "version": "v1.20.0",
+    "hp_values": [
+      100000,
+      100000
+    ],
+    "speed": 1,
+    "hidden": -1,
+    "flying": 0,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Patient_Zero"
+  },
+  "Fallen Soul": {
+    "name": "Fallen Soul",
+    "version": "v1.27.0",
+    "hp_values": [
+      150,
+      60,
+      75
+    ],
+    "speed": 4,
+    "hidden": 1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "fallen"
+    ],
+    "link": "https://tds.wiki/w/Fallen_Soul"
+  },
+  "Shock": {
+    "name": "Shock",
+    "version": "BETA v1.0.0",
+    "hp_values": [
+      100
+    ],
+    "speed": 8,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Shock"
+  },
+  "Void Rusher": {
+    "name": "Void Rusher",
+    "version": "v2.0.0",
+    "hp_values": [
+      800,
+      1250,
+      1500
+    ],
+    "speed": 12,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Void_Rusher"
+  },
+  "Super Slime": {
+    "name": "Super Slime",
+    "version": "v1.3.0",
+    "hp_values": [
+      12500
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster",
+      "polluted"
+    ],
+    "link": "https://tds.wiki/w/Super_Slime"
+  },
+  "Hazard": {
+    "name": "Hazard",
+    "version": "Release v1.0.0",
+    "hp_values": [
+      50
+    ],
+    "speed": 8,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Hazard"
+  },
+  "Ice Beacon": {
+    "name": "Ice Beacon",
+    "version": "v1.46.0",
+    "hp_values": [
+      6250,
+      2500
+    ],
+    "speed": 0.001,
+    "hidden": -1,
+    "flying": 1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "frost"
+    ],
+    "link": "https://tds.wiki/w/Ice_Beacon"
+  },
+  "Champion Templar": {
+    "name": "Champion Templar",
+    "version": "v1.71.0",
+    "hp_values": [
+      30000,
+      50000,
+      75000,
+      400000,
+      10000
+    ],
+    "speed": 1.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "fallen"
+    ],
+    "link": "https://tds.wiki/w/Champion_Templar"
+  },
+  "Charge": {
+    "name": "Charge",
+    "version": "Release v1.0.0",
+    "hp_values": [
+      160
+    ],
+    "speed": 8,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Charge"
+  },
+  "Crying Angel": {
+    "name": "Crying Angel",
+    "version": "Overhaul v1.3.0",
+    "hp_values": [
+      500
+    ],
+    "speed": 5,
+    "hidden": -1,
+    "flying": 1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "frost"
+    ],
+    "link": "https://tds.wiki/w/Crying_Angel_(Frost_Invasion)"
+  },
+  "Arrow": {
+    "name": "Arrow",
+    "version": "v1.17.2",
+    "hp_values": [
+      800
+    ],
+    "speed": 6.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "brainrot"
+    ],
+    "link": "https://tds.wiki/w/Arrow"
+  },
+  "Elite Boomer": {
+    "name": "Elite Boomer",
+    "version": "v1.45.0",
+    "hp_values": [
+      900,
+      2500
+    ],
+    "speed": 6,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Elite_Boomer"
+  },
+  "Molten Summoner": {
+    "name": "Molten Summoner",
+    "version": "v1.45.0",
+    "hp_values": [
+      15000,
+      16500
+    ],
+    "speed": 2.25,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Molten_Summoner"
+  },
+  "Blizzard Wizard": {
+    "name": "Blizzard Wizard",
+    "version": "v1.82.0",
+    "hp_values": [
+      3000
+    ],
+    "speed": 3.3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "frost"
+    ],
+    "link": "https://tds.wiki/w/Blizzard_Wizard"
+  },
+  "Balloon": {
+    "name": "Balloon",
+    "version": "Overhaul v1.0.0",
+    "hp_values": [
+      40,
+      50
+    ],
+    "speed": 6,
+    "hidden": -1,
+    "flying": 1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "zombie"
+    ],
+    "link": "https://tds.wiki/w/Balloon"
+  },
+  "Scout": {
+    "name": "Scout",
+    "version": "v1.4.2",
+    "hp_values": [
+      400
+    ],
+    "speed": 3.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "puppet",
+      "machine"
+    ],
+    "link": "https://tds.wiki/w/Scout_(Pizza_Party)"
+  },
+  "Mutagenic Blight": {
+    "name": "Mutagenic Blight",
+    "version": "v1.54.0",
+    "hp_values": [
+      10000
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "polluted"
+    ],
+    "link": "https://tds.wiki/w/Mutagenic_Blight"
+  },
+  "Extra C": {
+    "name": "Extra C",
+    "version": "v1.83.0a",
+    "hp_values": [
+      250,
+      400,
+      100
+    ],
+    "speed": 5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "actor"
+    ],
+    "link": "https://tds.wiki/w/Extra_C"
+  },
+  "Mystery": {
+    "name": "Mystery",
+    "version": "BETA v1.0.0",
+    "hp_values": [
+      80,
+      260,
+      100,
+      12
+    ],
+    "speed": 5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "mystery"
+    ],
+    "link": "https://tds.wiki/w/Mystery"
+  },
+  "Phantom": {
+    "name": "Phantom",
+    "version": "v2.0.0",
+    "hp_values": [
+      70,
+      100
+    ],
+    "speed": 4.5,
+    "hidden": 1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "void creature"
+    ],
+    "link": "https://tds.wiki/w/Phantom"
+  },
+  "Spindling": {
+    "name": "Spindling",
+    "version": "v1.83.0a",
+    "hp_values": [
+      3750,
+      6000,
+      5000
+    ],
+    "speed": 6,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "actor"
+    ],
+    "link": "https://tds.wiki/w/Spindling"
+  },
+  "Balloon Kid": {
+    "name": "Balloon Kid",
+    "version": "v1.3.0",
+    "hp_values": [
+      500
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": 1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "puppet"
+    ],
+    "link": "https://tds.wiki/w/Balloon_Kid"
+  },
+  "Headless Jaxe": {
+    "name": "Headless Jaxe",
+    "version": "v1.0.0g",
+    "hp_values": [
+      9999
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Headless_Jaxe"
+  },
+  "Nuclear Guardian": {
+    "name": "Nuclear Guardian",
+    "version": "v1.3.0",
+    "hp_values": [
+      175000,
+      14000
+    ],
+    "speed": 2.4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "polluted"
+    ],
+    "link": "https://tds.wiki/w/Nuclear_Guardian"
+  },
+  "Null Engineer": {
+    "name": "Null Engineer",
+    "version": "v1.79.0",
+    "hp_values": [
+      3750,
+      7500,
+      15000
+    ],
+    "speed": 2.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null"
+    ],
+    "link": "https://tds.wiki/w/Null_Engineer"
+  },
+  "Echo of Guilt": {
+    "name": "Echo of Guilt",
+    "version": "v2.16.0",
+    "hp_values": [
+      162500,
+      400000,
+      350000
+    ],
+    "speed": 1.2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Echo_of_Guilt"
+  },
+  "Rift Walker": {
+    "name": "Rift Walker",
+    "version": "v1.79.0",
+    "hp_values": [
+      200000,
+      2500000,
+      1000000
+    ],
+    "speed": 1.1,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "god"
+    ],
+    "link": "https://tds.wiki/w/Rift_Walker"
+  },
+  "Hex Wraith": {
+    "name": "Hex Wraith",
+    "version": "v1.38.0",
+    "hp_values": [
+      45,
+      70
+    ],
+    "speed": 3,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Hex_Wraith"
+  },
+  "Cat": {
+    "name": "Cat",
+    "version": "v1.41.0",
+    "hp_values": [
+      65,
+      100
+    ],
+    "speed": 5.5,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "brainrot"
+    ],
+    "link": "https://tds.wiki/w/Cat"
+  },
+  "Soccer Ball": {
+    "name": "Soccer Ball",
+    "version": "v1.91.0",
+    "hp_values": [
+      8,
+      10,
+      12,
+      14
+    ],
+    "speed": 3.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "backyard legend"
+    ],
+    "link": "https://tds.wiki/w/Soccer_Ball"
+  },
+  "Spy Ducky": {
+    "name": "Spy Ducky",
+    "version": "v1.2.0",
+    "hp_values": [
+      16
+    ],
+    "speed": 3.5,
+    "hidden": 1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "duck"
+    ],
+    "link": "https://tds.wiki/w/Spy_Ducky_(D00M%27s_Revenge)"
+  },
+  "Korblox Deathwalker": {
+    "name": "Korblox Deathwalker",
+    "version": "v1.57.0",
+    "hp_values": [
+      40000,
+      50000,
+      400000
+    ],
+    "speed": 1.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "god",
+      "korblox"
+    ],
+    "link": "https://tds.wiki/w/Korblox_Deathwalker_(The_Hunt:_Mega_Edition)"
+  },
+  "Korblox Warrior": {
+    "name": "Korblox Warrior",
+    "version": "v1.16.0",
+    "hp_values": [
+      500,
+      1600
+    ],
+    "speed": 1.1,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": 0,
+    "race": [
+      "korblox"
+    ],
+    "link": "https://tds.wiki/w/Korblox_Warrior_(The_Hunt)"
+  },
+  "Corrupted Revenant": {
+    "name": "Corrupted Revenant",
+    "version": "v1.76.2b",
+    "hp_values": [
+      500
+    ],
+    "speed": 2.8,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null"
+    ],
+    "link": "https://tds.wiki/w/Corrupted_Revenant"
+  },
+  "Ducky D00M": {
+    "name": "Ducky D00M",
+    "version": "v1.2.0",
+    "hp_values": [
+      250000
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "machine",
+      "duck"
+    ],
+    "link": "https://tds.wiki/w/Ducky_D00M_(D00M%27s_Revenge)"
+  },
+  "Neuro Runner": {
+    "name": "Neuro Runner",
+    "version": "v1.37.0",
+    "hp_values": [
+      125,
+      250
+    ],
+    "speed": 6,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Neuro_Runner"
+  },
+  "Corrupted Terror": {
+    "name": "Corrupted Terror",
+    "version": "v1.76.2b",
+    "hp_values": [
+      7500
+    ],
+    "speed": 1.75,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null"
+    ],
+    "link": "https://tds.wiki/w/Corrupted_Terror"
+  },
+  "Titus": {
+    "name": "Titus",
+    "version": "v1.37.0",
+    "hp_values": [
+      15000,
+      40000
+    ],
+    "speed": 2.6,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null",
+      "human"
+    ],
+    "link": "https://tds.wiki/w/Titus"
+  },
+  "Cool Ducky": {
+    "name": "Cool Ducky",
+    "version": "v1.61.0",
+    "hp_values": [
+      6,
+      12,
+      10
+    ],
+    "speed": 6.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "duck"
+    ],
+    "link": "https://tds.wiki/w/Cool_Ducky_(Ducky_Revenge)"
+  },
+  "P3NGU": {
+    "name": "P3NGU",
+    "version": "v1.61.0",
+    "hp_values": [
+      2500,
+      5000,
+      10000
+    ],
+    "speed": 2.35,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "machine",
+      "duck"
+    ],
+    "link": "https://tds.wiki/w/P3NGU_(Ducky_Revenge)"
+  },
+  "Conserver": {
+    "name": "Conserver",
+    "version": "v1.38.0",
+    "hp_values": [
+      80000,
+      400000
+    ],
+    "speed": 1.25,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Conserver"
+  },
+  "Korblox Undead": {
+    "name": "Korblox Undead",
+    "version": "v1.16.0",
+    "hp_values": [
+      45,
+      90
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": 0,
+    "race": [
+      "korblox"
+    ],
+    "link": "https://tds.wiki/w/Korblox_Undead_(The_Hunt)"
+  },
+  "Korblox Soul": {
+    "name": "Korblox Soul",
+    "version": "v1.23.0",
+    "hp_values": [
+      12,
+      20,
+      30
+    ],
+    "speed": 4,
+    "hidden": 1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": 0,
+    "race": [
+      "korblox"
+    ],
+    "link": "https://tds.wiki/w/Korblox_Soul_(The_Classic)"
+  },
+  "Shroogma": {
+    "name": "Shroogma",
+    "version": "v1.0.0b",
+    "hp_values": [
+      35
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Shroogma"
+  },
+  "Nulling": {
+    "name": "Nulling",
+    "version": "v1.76.2b",
+    "hp_values": [
+      10,
+      15,
+      5,
+      40,
+      20
+    ],
+    "speed": 3.25,
+    "hidden": 1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null"
+    ],
+    "link": "https://tds.wiki/w/Nulling"
+  },
+  "Null Brawler": {
+    "name": "Null Brawler",
+    "version": "v1.79.0",
+    "hp_values": [
+      5000,
+      10000
+    ],
+    "speed": 6,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null"
+    ],
+    "link": "https://tds.wiki/w/Null_Brawler"
+  },
+  "Swamp Monster": {
+    "name": "Swamp Monster",
+    "version": "v1.0.0b",
+    "hp_values": [
+      65000
+    ],
+    "speed": 1.35,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Swamp_Monster"
+  },
+  "Null Electroshocker": {
+    "name": "Null Electroshocker",
+    "version": "v1.78.0",
+    "hp_values": [
+      500,
+      1000,
+      3500,
+      1500
+    ],
+    "speed": 6.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null"
+    ],
+    "link": "https://tds.wiki/w/Null_Electroshocker"
+  },
+  "Null Runner": {
+    "name": "Null Runner",
+    "version": "v1.77.0",
+    "hp_values": [
+      8,
+      12,
+      10,
+      25,
+      20,
+      45
+    ],
+    "speed": 6.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null"
+    ],
+    "link": "https://tds.wiki/w/Null_Runner"
+  },
+  "Korblox Seeker": {
+    "name": "Korblox Seeker",
+    "version": "v1.57.0",
+    "hp_values": [
+      15,
+      25,
+      30,
+      5,
+      6
+    ],
+    "speed": 3.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "korblox"
+    ],
+    "link": "https://tds.wiki/w/Korblox_Seeker_(The_Hunt:_Mega_Edition)"
+  },
+  "Cart": {
+    "name": "Cart",
+    "version": "v1.2.0",
+    "hp_values": [
+      25
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "duck"
+    ],
+    "link": "https://tds.wiki/w/Cart"
+  },
+  "Guest": {
+    "name": "Guest",
+    "version": "v1.41.0",
+    "hp_values": [
+      12,
+      18
+    ],
+    "speed": 6,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "pls donate"
+    ],
+    "link": "https://tds.wiki/w/Guest"
+  },
+  "Missile Ducky": {
+    "name": "Missile Ducky",
+    "version": "v1.61.0",
+    "hp_values": [
+      225,
+      450,
+      1000
+    ],
+    "speed": 5.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "duck"
+    ],
+    "link": "https://tds.wiki/w/Missile_Ducky"
+  },
+  "Alien": {
+    "name": "Alien",
+    "version": "v1.41.0",
+    "hp_values": [
+      1000,
+      1750
+    ],
+    "speed": 4.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "pls donate"
+    ],
+    "link": "https://tds.wiki/w/Alien_(Pls_Donate)"
+  },
+  "Corrupted Conserver": {
+    "name": "Corrupted Conserver",
+    "version": "v1.39.0",
+    "hp_values": [
+      150000,
+      475000
+    ],
+    "speed": 1.25,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null",
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Corrupted_Conserver_(Hexscape)"
+  },
+  "Long Ducky": {
+    "name": "Long Ducky",
+    "version": "v1.2.0",
+    "hp_values": [
+      160
+    ],
+    "speed": 2.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "duck"
+    ],
+    "link": "https://tds.wiki/w/Long_Ducky_(D00M%27s_Revenge)"
+  },
+  "Null Goon": {
+    "name": "Null Goon",
+    "version": "v1.77.0",
+    "hp_values": [
+      75,
+      150,
+      300,
+      750,
+      200
+    ],
+    "speed": 4.5,
+    "hidden": 1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null"
+    ],
+    "link": "https://tds.wiki/w/Null_Goon"
+  },
+  "Werewolf": {
+    "name": "Werewolf",
+    "version": "v1.9.0g",
+    "hp_values": [
+      6000
+    ],
+    "speed": 4.6,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Werewolf_(Lunar_Overture)"
+  },
+  "Decoy": {
+    "name": "Decoy",
+    "version": "v1.91.0",
+    "hp_values": [
+      3000,
+      4500
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "backyard legend"
+    ],
+    "link": "https://tds.wiki/w/Decoy"
+  },
+  "Penumbras": {
+    "name": "Penumbras",
+    "version": "v1.0.0d",
+    "hp_values": [
+      120000
+    ],
+    "speed": 1,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Penumbras_(Solar_Eclipse)"
+  },
+  "Eclipsed": {
+    "name": "Eclipsed",
+    "version": "v1.76.2b",
+    "hp_values": [
+      2500,
+      3500
+    ],
+    "speed": 3.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null"
+    ],
+    "link": "https://tds.wiki/w/Eclipsed_(Nil_Zone)"
+  },
+  "Mother Ducky": {
+    "name": "Mother Ducky",
+    "version": "v1.2.0",
+    "hp_values": [
+      40
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "duck"
+    ],
+    "link": "https://tds.wiki/w/Mother_Ducky_(D00M%27s_Revenge)"
+  },
+  "Corrupted Horror": {
+    "name": "Corrupted Horror",
+    "version": "v1.76.2b",
+    "hp_values": [
+      800
+    ],
+    "speed": 3,
+    "hidden": 0,
+    "flying": 1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null"
+    ],
+    "link": "https://tds.wiki/w/Corrupted_Horror"
+  },
+  "Korblox Guard": {
+    "name": "Korblox Guard",
+    "version": "v1.16.0",
+    "hp_values": [
+      15,
+      25
+    ],
+    "speed": 6.5,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "korblox"
+    ],
+    "link": "https://tds.wiki/w/Korblox_Guard_(The_Hunt)"
+  },
+  "Mummy": {
+    "name": "Mummy",
+    "version": "v1.0.0a",
+    "hp_values": [
+      40
+    ],
+    "speed": 2.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Mummy_(Solar_Eclipse)"
+  },
+  "Jaxe": {
+    "name": "Jaxe",
+    "version": "v1.0.0a",
+    "hp_values": [
+      5000
+    ],
+    "speed": 1,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Jaxe_(Solar_Eclipse)"
+  },
+  "Soccer Speedy": {
+    "name": "Soccer Speedy",
+    "version": "v1.91.0",
+    "hp_values": [
+      1300
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "backyard legend"
+    ],
+    "link": "https://tds.wiki/w/Soccer_Speedy"
+  },
+  "Ducky": {
+    "name": "Ducky",
+    "version": "v1.61.0",
+    "hp_values": [
+      4,
+      8
+    ],
+    "speed": 3.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "duck"
+    ],
+    "link": "https://tds.wiki/w/Ducky_(Ducky_Revenge)"
+  },
+  "Mind Shackled": {
+    "name": "Mind Shackled",
+    "version": "v1.37.0",
+    "hp_values": [
+      900,
+      1500
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Mind_Shackled"
+  },
+  "Null Medic": {
+    "name": "Null Medic",
+    "version": "v1.78.0",
+    "hp_values": [
+      1750,
+      8000,
+      3000,
+      2500
+    ],
+    "speed": 3.8,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null"
+    ],
+    "link": "https://tds.wiki/w/Null_Medic"
+  },
+  "Aged Eggroll ": {
+    "name": "Aged Eggroll ",
+    "version": "v1.61.0",
+    "hp_values": [
+      55,
+      110
+    ],
+    "speed": 3.75,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "duck"
+    ],
+    "link": "https://tds.wiki/w/Aged_Eggroll_3"
+  },
+  "Mega Ducky": {
+    "name": "Mega Ducky",
+    "version": "v1.61.0",
+    "hp_values": [
+      5000,
+      10000,
+      15000
+    ],
+    "speed": 2.25,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "duck"
+    ],
+    "link": "https://tds.wiki/w/Mega_Ducky"
+  },
+  "Upper Body": {
+    "name": "Upper Body",
+    "version": "v1.38.0",
+    "hp_values": [
+      180,
+      250,
+      200
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "polluted"
+    ],
+    "link": "https://tds.wiki/w/Upper_Body"
+  },
+  "Sports Drink": {
+    "name": "Sports Drink",
+    "version": "v1.91.0",
+    "hp_values": [
+      500,
+      1000,
+      550,
+      880,
+      1300
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "backyard legend"
+    ],
+    "link": "https://tds.wiki/w/Sports_Drink"
+  },
+  "Null Guardian": {
+    "name": "Null Guardian",
+    "version": "v1.78.0",
+    "hp_values": [
+      50000,
+      500000
+    ],
+    "speed": 1.8,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null"
+    ],
+    "link": "https://tds.wiki/w/Null_Guardian"
+  },
+  "Crowd Pleaser": {
+    "name": "Crowd Pleaser",
+    "version": "v1.91.0",
+    "hp_values": [
+      600,
+      800,
+      1000
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "backyard legend"
+    ],
+    "link": "https://tds.wiki/w/Crowd_Pleaser"
+  },
+  "Null Missile APC": {
+    "name": "Null Missile APC",
+    "version": "v1.77.0",
+    "hp_values": [
+      1000,
+      2000
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null",
+      "machine"
+    ],
+    "link": "https://tds.wiki/w/Null_Missile_APC"
+  },
+  "Overgrowth": {
+    "name": "Overgrowth",
+    "version": "v1.0.0b",
+    "hp_values": [
+      90
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Overgrowth_(Solar_Eclipse)"
+  },
+  "Kronus": {
+    "name": "Kronus",
+    "version": "v1.79.0",
+    "hp_values": [
+      50000,
+      150000
+    ],
+    "speed": 1.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "human"
+    ],
+    "link": "https://tds.wiki/w/Kronus"
+  },
+  "Null Dredge": {
+    "name": "Null Dredge",
+    "version": "v1.77.0",
+    "hp_values": [
+      55,
+      85,
+      80,
+      150,
+      30,
+      60,
+      50
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null"
+    ],
+    "link": "https://tds.wiki/w/Null_Dredge"
+  },
+  "Executioner Skeleton": {
+    "name": "Executioner Skeleton",
+    "version": "v1.79.0",
+    "hp_values": [
+      5000
+    ],
+    "speed": 3.65,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "skeleton"
+    ],
+    "link": "https://tds.wiki/w/Executioner_Skeleton_(Null_%26_Void)"
+  },
+  "Enigma": {
+    "name": "Enigma",
+    "version": "v1.76.2b",
+    "hp_values": [
+      2000,
+      100
+    ],
+    "speed": 10,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "mystery",
+      "null"
+    ],
+    "link": "https://tds.wiki/w/Enigma_(Nil_Zone)"
+  },
+  "Mechanical Rot": {
+    "name": "Mechanical Rot",
+    "version": "v1.76.4a",
+    "hp_values": [
+      600000
+    ],
+    "speed": 1,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "machine",
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Mechanical_Rot_(Nil_Zone)"
+  },
+  "Trader": {
+    "name": "Trader",
+    "version": "v1.41.0",
+    "hp_values": [
+      250,
+      450
+    ],
+    "speed": 3.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "pls donate"
+    ],
+    "link": "https://tds.wiki/w/Trader"
+  },
+  "Corrupted Wraith": {
+    "name": "Corrupted Wraith",
+    "version": "v1.76.2b",
+    "hp_values": [
+      85
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null"
+    ],
+    "link": "https://tds.wiki/w/Corrupted_Wraith"
+  },
+  "Korblox Necromancer": {
+    "name": "Korblox Necromancer",
+    "version": "v1.57.0",
+    "hp_values": [
+      30000,
+      15000
+    ],
+    "speed": 2.75,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "korblox"
+    ],
+    "link": "https://tds.wiki/w/Korblox_Necromancer"
+  },
+  "Hex Spawn": {
+    "name": "Hex Spawn",
+    "version": "v1.38.0",
+    "hp_values": [
+      8,
+      10
+    ],
+    "speed": 3.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Hex_Spawn"
+  },
+  "Korblox General": {
+    "name": "Korblox General",
+    "version": "v1.23.0",
+    "hp_values": [
+      2000,
+      2500,
+      3000
+    ],
+    "speed": 1.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": 0,
+    "race": [
+      "korblox"
+    ],
+    "link": "https://tds.wiki/w/Korblox_General_(The_Classic)"
+  },
+  "Noob": {
+    "name": "Noob",
+    "version": "v1.41.0",
+    "hp_values": [
+      5,
+      10
+    ],
+    "speed": 2.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "pls donate"
+    ],
+    "link": "https://tds.wiki/w/Noob"
+  },
+  "Boombox": {
+    "name": "Boombox",
+    "version": "v1.91.0",
+    "hp_values": [
+      40,
+      60,
+      50,
+      66,
+      45,
+      60
+    ],
+    "speed": 2.8,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "backyard legend"
+    ],
+    "link": "https://tds.wiki/w/Boombox"
+  },
+  "Bones": {
+    "name": "Bones",
+    "version": "v1.0.0a",
+    "hp_values": [
+      60
+    ],
+    "speed": 2.35,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "skeleton"
+    ],
+    "link": "https://tds.wiki/w/Bones_(Solar_Eclipse)"
+  },
+  "Quick Pawn": {
+    "name": "Quick Pawn",
+    "version": "v1.37.0",
+    "hp_values": [
+      12,
+      16
+    ],
+    "speed": 7,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Quick_Pawn"
+  },
+  "Eggroll ": {
+    "name": "Eggroll ",
+    "version": "v1.61.0",
+    "hp_values": [
+      9,
+      17,
+      35
+    ],
+    "speed": 3.25,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "duck"
+    ],
+    "link": "https://tds.wiki/w/Eggroll_2"
+  },
+  "Right Hand": {
+    "name": "Right Hand",
+    "version": "v1.9.0l",
+    "hp_values": [
+      300000
+    ],
+    "speed": 1.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "god"
+    ],
+    "link": "https://tds.wiki/w/Right_Hand"
+  },
+  "Ducky Unit": {
+    "name": "Ducky Unit",
+    "version": "v1.61.0",
+    "hp_values": [
+      2250,
+      4500,
+      8000
+    ],
+    "speed": 2.7,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "duck"
+    ],
+    "link": "https://tds.wiki/w/Ducky_Unit_(Ducky_Revenge)"
+  },
+  "Corrupted Titus": {
+    "name": "Corrupted Titus",
+    "version": "v1.39.0",
+    "hp_values": [
+      1000000,
+      30000,
+      80000
+    ],
+    "speed": 0.55,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null",
+      "human"
+    ],
+    "link": "https://tds.wiki/w/Corrupted_Titus"
+  },
+  "Null Sentry": {
+    "name": "Null Sentry",
+    "version": "v1.79.0",
+    "hp_values": [
+      500
+    ],
+    "speed": 0,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null",
+      "machine"
+    ],
+    "link": "https://tds.wiki/w/Null_Sentry"
+  },
+  "Scarecrow": {
+    "name": "Scarecrow",
+    "version": "v1.0.0a",
+    "hp_values": [
+      85
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Scarecrow_(Solar_Eclipse)"
+  },
+  "Eggroll": {
+    "name": "Eggroll",
+    "version": "v1.2.0",
+    "hp_values": [
+      20
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "duck"
+    ],
+    "link": "https://tds.wiki/w/Eggroll"
+  },
+  "Swamper": {
+    "name": "Swamper",
+    "version": "v1.9.0b",
+    "hp_values": [
+      500
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Swamper"
+  },
+  "Whistle": {
+    "name": "Whistle",
+    "version": "v1.91.0",
+    "hp_values": [
+      250,
+      350,
+      300,
+      175
+    ],
+    "speed": 2.75,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "backyard legend"
+    ],
+    "link": "https://tds.wiki/w/Whistle"
+  },
+  "Hallow Guard": {
+    "name": "Hallow Guard",
+    "version": "v1.9.0g",
+    "hp_values": [
+      3000,
+      2500,
+      3000
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "skeleton"
+    ],
+    "link": "https://tds.wiki/w/Hallow_Guard_(Lunar_Overture)"
+  },
+  "Null Pursuit": {
+    "name": "Null Pursuit",
+    "version": "v1.79.0",
+    "hp_values": [
+      4250,
+      8500
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": 1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null",
+      "machine"
+    ],
+    "link": "https://tds.wiki/w/Null_Pursuit"
+  },
+  "Flying Ducky": {
+    "name": "Flying Ducky",
+    "version": "V1.61.0",
+    "hp_values": [
+      37,
+      75,
+      125
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": 1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "duck"
+    ],
+    "link": "https://tds.wiki/w/Flying_Ducky_(Ducky_Revenge)"
+  },
+  "Synaptic": {
+    "name": "Synaptic",
+    "version": "v1.37.0",
+    "hp_values": [
+      750,
+      1200
+    ],
+    "speed": 6.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Synaptic"
+  },
+  "Operator Ducky": {
+    "name": "Operator Ducky",
+    "version": "v1.2.0",
+    "hp_values": [
+      100
+    ],
+    "speed": 3,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": 0,
+    "lead": -1,
+    "race": [
+      "duck"
+    ],
+    "link": "https://tds.wiki/w/Operator_Ducky_(D00M%27s_Revenge)"
+  },
+  "Explosive Ducky": {
+    "name": "Explosive Ducky",
+    "version": "v1.61.0",
+    "hp_values": [
+      30,
+      60,
+      500
+    ],
+    "speed": 5.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "duck"
+    ],
+    "link": "https://tds.wiki/w/Explosive_Ducky_(Ducky_Revenge)"
+  },
+  "Chunky Ducky": {
+    "name": "Chunky Ducky",
+    "version": "v1.61.0",
+    "hp_values": [
+      750,
+      1500,
+      2500
+    ],
+    "speed": 2.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "duck"
+    ],
+    "link": "https://tds.wiki/w/Chunky_Ducky"
+  },
+  "Soccer Head": {
+    "name": "Soccer Head",
+    "version": "v1.91.0",
+    "hp_values": [
+      90,
+      125,
+      100,
+      140,
+      160,
+      300
+    ],
+    "speed": 4.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "backyard legend"
+    ],
+    "link": "https://tds.wiki/w/Soccer_Head"
+  },
+  "Dev": {
+    "name": "Dev",
+    "version": "v1.41.0",
+    "hp_values": [
+      1000,
+      2500
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "pls donate"
+    ],
+    "link": "https://tds.wiki/w/Dev"
+  },
+  "Redcliff Traitor": {
+    "name": "Redcliff Traitor",
+    "version": "v1.23.0",
+    "hp_values": [
+      400,
+      800,
+      1000,
+      1250
+    ],
+    "speed": 3.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "korblox"
+    ],
+    "link": "https://tds.wiki/w/Redcliff_Traitor_(The_Classic)"
+  },
+  "Grandmother Ducky": {
+    "name": "Grandmother Ducky",
+    "version": "v1.61.0",
+    "hp_values": [
+      250,
+      500,
+      150
+    ],
+    "speed": 4.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "duck"
+    ],
+    "link": "https://tds.wiki/w/Grandmother_Ducky"
+  },
+  "Null Beast": {
+    "name": "Null Beast",
+    "version": "v1.76.2b",
+    "hp_values": [
+      800,
+      2000,
+      3000,
+      10000,
+      5000,
+      1200
+    ],
+    "speed": 8.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null"
+    ],
+    "link": "https://tds.wiki/w/Null_Beast"
+  },
+  "Corrupted Blight Walker": {
+    "name": "Corrupted Blight Walker",
+    "version": "v1.76.2b",
+    "hp_values": [
+      1250
+    ],
+    "speed": 6.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null"
+    ],
+    "link": "https://tds.wiki/w/Corrupted_Blight_Walker"
+  },
+  "Evil Ducky": {
+    "name": "Evil Ducky",
+    "version": "v1.61.0",
+    "hp_values": [
+      200,
+      400
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "duck"
+    ],
+    "link": "https://tds.wiki/w/Evil_Ducky_(Ducky_Revenge)"
+  },
+  "Lost Glitch": {
+    "name": "Lost Glitch",
+    "version": "v1.77.0",
+    "hp_values": [
+      150,
+      250,
+      175,
+      300,
+      40,
+      80
+    ],
+    "speed": 6,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null"
+    ],
+    "link": "https://tds.wiki/w/Lost_Glitch"
+  },
+  "Left Hand": {
+    "name": "Left Hand",
+    "version": "v1.9.0l",
+    "hp_values": [
+      300000
+    ],
+    "speed": 1.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "god"
+    ],
+    "link": "https://tds.wiki/w/Left_Hand"
+  },
+  "Ducky D00M III": {
+    "name": "Ducky D00M III",
+    "version": "v1.61.0",
+    "hp_values": [
+      100000,
+      200000,
+      50000
+    ],
+    "speed": 1,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "machine",
+      "duck"
+    ],
+    "link": "https://tds.wiki/w/Ducky_D00M_III"
+  },
+  "Hex Revenant": {
+    "name": "Hex Revenant",
+    "version": "v1.38.0",
+    "hp_values": [
+      300,
+      500
+    ],
+    "speed": 3.3,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Hex_Revenant"
+  },
+  "Null Pyromancer": {
+    "name": "Null Pyromancer",
+    "version": "v1.77.0",
+    "hp_values": [
+      1750,
+      2000,
+      15000,
+      50000,
+      1500,
+      2500,
+      4000
+    ],
+    "speed": 3.75,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null"
+    ],
+    "link": "https://tds.wiki/w/Null_Pyromancer"
+  },
+  "Duffle Bag": {
+    "name": "Duffle Bag",
+    "version": "v1.91.0",
+    "hp_values": [
+      1200,
+      2500,
+      1320,
+      2200,
+      2000
+    ],
+    "speed": 1.9,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "backyard legend"
+    ],
+    "link": "https://tds.wiki/w/Duffle_Bag"
+  },
+  "Null Scout": {
+    "name": "Null Scout",
+    "version": "v1.77.0",
+    "hp_values": [
+      175,
+      225,
+      350,
+      700,
+      30,
+      80
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null"
+    ],
+    "link": "https://tds.wiki/w/Null_Scout"
+  },
+  "Forsaken Skull": {
+    "name": "Forsaken Skull",
+    "version": "v1.38.0",
+    "hp_values": [
+      150,
+      300
+    ],
+    "speed": 5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Forsaken_Skull"
+  },
+  "Corrupted Hazmn": {
+    "name": "Corrupted Hazmn",
+    "version": "v1.41.0",
+    "hp_values": [
+      50000,
+      225000
+    ],
+    "speed": 1.2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "pls donate",
+      "null"
+    ],
+    "link": "https://tds.wiki/w/Corrupted_Haz3mn"
+  },
+  "UFO": {
+    "name": "UFO",
+    "version": "v1.41.0",
+    "hp_values": [
+      500,
+      1000
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": 1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "pls donate"
+    ],
+    "link": "https://tds.wiki/w/UFO_(Pls_Donate)"
+  },
+  "Blight Walker": {
+    "name": "Blight Walker",
+    "version": "v1.38.0",
+    "hp_values": [
+      750,
+      1500,
+      1000,
+      1750
+    ],
+    "speed": 6,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Blight_Walker"
+  },
+  "Null Commander": {
+    "name": "Null Commander",
+    "version": "v1.77.0",
+    "hp_values": [
+      25000,
+      80000,
+      50000
+    ],
+    "speed": 2.2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null"
+    ],
+    "link": "https://tds.wiki/w/Null_Commander"
+  },
+  "Null Guardian Clone": {
+    "name": "Null Guardian Clone",
+    "version": "v1.78.0",
+    "hp_values": [
+      1250,
+      20000
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null"
+    ],
+    "link": "https://tds.wiki/w/Null_Guardian_Clone"
+  },
+  "Brain Bound": {
+    "name": "Brain Bound",
+    "version": "v1.37.0",
+    "hp_values": [
+      40,
+      60
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Brain_Bound"
+  },
+  "Troll": {
+    "name": "Troll",
+    "version": "v1.41.0",
+    "hp_values": [
+      40,
+      60
+    ],
+    "speed": 3,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "pls donate"
+    ],
+    "link": "https://tds.wiki/w/Troll"
+  },
+  "Pawn": {
+    "name": "Pawn",
+    "version": "v1.37.0",
+    "hp_values": [
+      6,
+      10
+    ],
+    "speed": 3.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Pawn"
+  },
+  "Fey Yoshida": {
+    "name": "Fey Yoshida",
+    "version": "Overhaul v1.3.0",
+    "hp_values": [
+      300
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "metaverse"
+    ],
+    "link": "https://tds.wiki/w/Fey_Yoshida"
+  },
+  "Null Accelerator": {
+    "name": "Null Accelerator",
+    "version": "v1.79.0",
+    "hp_values": [
+      35000,
+      135000
+    ],
+    "speed": 3.25,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null"
+    ],
+    "link": "https://tds.wiki/w/Null_Accelerator"
+  },
+  "Pumpkid": {
+    "name": "Pumpkid",
+    "version": "v1.9.0b",
+    "hp_values": [
+      16
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Pumpkid"
+  },
+  "Witch": {
+    "name": "Witch",
+    "version": "v1.9.0g",
+    "hp_values": [
+      250
+    ],
+    "speed": 2.4,
+    "hidden": -1,
+    "flying": 1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Witch_(Lunar_Overture)"
+  },
+  "Zombie Horse": {
+    "name": "Zombie Horse",
+    "version": "v1.0.0d",
+    "hp_values": [
+      750
+    ],
+    "speed": 6,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster",
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Zombie_Horse"
+  },
+  "Agent Ducky": {
+    "name": "Agent Ducky",
+    "version": "v1.2.0",
+    "hp_values": [
+      50
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "duck"
+    ],
+    "link": "https://tds.wiki/w/Agent_Ducky_(D00M%27s_Revenge)"
+  },
+  "Fat Ducky": {
+    "name": "Fat Ducky",
+    "version": "v1.61.0",
+    "hp_values": [
+      87,
+      175
+    ],
+    "speed": 2.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "duck"
+    ],
+    "link": "https://tds.wiki/w/Fat_Ducky_(Ducky_Revenge)"
+  },
+  "Undead": {
+    "name": "Undead",
+    "version": "v1.0.0a",
+    "hp_values": [
+      25
+    ],
+    "speed": 2.2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Undead_(Solar_Eclipse)"
+  },
+  "Rotting Terror": {
+    "name": "Rotting Terror",
+    "version": "v1.38.0",
+    "hp_values": [
+      1000,
+      2000,
+      1500,
+      3000
+    ],
+    "speed": 2.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Rotting_Terror"
+  },
+  "Null Crook Boss": {
+    "name": "Null Crook Boss",
+    "version": "v1.77.0",
+    "hp_values": [
+      350,
+      750,
+      1250,
+      3000,
+      900,
+      1750,
+      2000
+    ],
+    "speed": 3.25,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null"
+    ],
+    "link": "https://tds.wiki/w/Null_Crook_Boss"
+  },
+  "Nightmarish Hulk": {
+    "name": "Nightmarish Hulk",
+    "version": "v1.38.0",
+    "hp_values": [
+      2000,
+      3000
+    ],
+    "speed": 5.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Nightmarish_Hulk"
+  },
+  "Elite Ducky": {
+    "name": "Elite Ducky",
+    "version": "v1.61.0",
+    "hp_values": [
+      125,
+      250,
+      400
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "duck"
+    ],
+    "link": "https://tds.wiki/w/Elite_Ducky"
+  },
+  "Hex Drako": {
+    "name": "Hex Drako",
+    "version": "v1.39.0",
+    "hp_values": [
+      500,
+      1000
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Hex_Drako"
+  },
+  "Nerd Ducky": {
+    "name": "Nerd Ducky",
+    "version": "v1.61.0",
+    "hp_values": [
+      1000000
+    ],
+    "speed": 0.75,
+    "hidden": -1,
+    "flying": 0,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "machine",
+      "duck"
+    ],
+    "link": "https://tds.wiki/w/Nerd_Ducky"
+  },
+  "Ent": {
+    "name": "Ent",
+    "version": "v1.0.0b",
+    "hp_values": [
+      3000
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Ent"
+  },
+  "Hex Weaver": {
+    "name": "Hex Weaver",
+    "version": "v1.39.0",
+    "hp_values": [
+      1250,
+      2500
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Hex_Weaver"
+  },
+  "Goal Keeper": {
+    "name": "Goal Keeper",
+    "version": "v1.91.0",
+    "hp_values": [
+      10000,
+      20000,
+      45000
+    ],
+    "speed": 2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "backyard legend"
+    ],
+    "link": "https://tds.wiki/w/Goal_Keeper"
+  },
+  "Felipe": {
+    "name": "Felipe",
+    "version": "v1.91.0",
+    "hp_values": [
+      45000,
+      75000,
+      17500
+    ],
+    "speed": 1.2,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "backyard legend"
+    ],
+    "link": "https://tds.wiki/w/Felipe"
+  },
+  "Primordial Drakobloxxer": {
+    "name": "Primordial Drakobloxxer",
+    "version": "v1.39.0",
+    "hp_values": [
+      250000,
+      1250000
+    ],
+    "speed": 1,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster",
+      "god"
+    ],
+    "link": "https://tds.wiki/w/Primordial_Drakobloxxer"
+  },
+  "Gravestone": {
+    "name": "Gravestone",
+    "version": "v1.79.0",
+    "hp_values": [
+      300,
+      404
+    ],
+    "speed": 0,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "skeleton"
+    ],
+    "link": "https://tds.wiki/w/Gravestone"
+  },
+  "Referee": {
+    "name": "Referee",
+    "version": "v1.91.0",
+    "hp_values": [
+      4000,
+      10000,
+      3600,
+      5000
+    ],
+    "speed": 1.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "backyard legend"
+    ],
+    "link": "https://tds.wiki/w/Referee"
+  },
+  "Null Freezer": {
+    "name": "Null Freezer",
+    "version": "v1.77.0",
+    "hp_values": [
+      400,
+      725,
+      600,
+      1000,
+      225,
+      450
+    ],
+    "speed": 5.5,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null"
+    ],
+    "link": "https://tds.wiki/w/Null_Freezer"
+  },
+  "Soccer Goal": {
+    "name": "Soccer Goal",
+    "version": "v1.91.0",
+    "hp_values": [
+      10000,
+      20000,
+      4000,
+      6000
+    ],
+    "speed": 1.75,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "backyard legend"
+    ],
+    "link": "https://tds.wiki/w/Soccer_Goal"
+  },
+  "Hex Mimic": {
+    "name": "Hex Mimic",
+    "version": "v1.38.0",
+    "hp_values": [
+      100,
+      250,
+      200,
+      400
+    ],
+    "speed": 3.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Hex_Mimic"
+  },
+  "Echo of Resentment": {
+    "name": "Echo of Resentment",
+    "version": "v2.15.0",
+    "hp_values": [
+      75000,
+      175000,
+      150000
+    ],
+    "speed": 2.4,
+    "hidden": -1,
+    "flying": 0,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "Umbra's legion"
+    ],
+    "link": "https://tds.wiki/w/Echo_of_Resentment"
+  },
+  "Null Shrieker": {
+    "name": "Null Shrieker",
+    "version": "v1.78.0",
+    "hp_values": [
+      150,
+      300,
+      175,
+      350
+    ],
+    "speed": 4.75,
+    "hidden": -1,
+    "flying": 1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null"
+    ],
+    "link": "https://tds.wiki/w/Null_Shrieker"
+  },
+  "Cleats": {
+    "name": "Cleats",
+    "version": "v1.91.0",
+    "hp_values": [
+      12,
+      16,
+      14,
+      18,
+      10
+    ],
+    "speed": 6.5,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "backyard legend"
+    ],
+    "link": "https://tds.wiki/w/Cleats"
+  },
+  "Hex Corpse": {
+    "name": "Hex Corpse",
+    "version": "v1.38.0",
+    "hp_values": [
+      125,
+      250,
+      200
+    ],
+    "speed": 4,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Hex_Corpse"
+  },
+  "Null Warden": {
+    "name": "Null Warden",
+    "version": "v1.77.0",
+    "hp_values": [
+      3000,
+      5000,
+      6000,
+      1500,
+      4000
+    ],
+    "speed": 3.3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": 0,
+    "race": [
+      "null"
+    ],
+    "link": "https://tds.wiki/w/Null_Warden"
+  },
+  "Hexs Maw": {
+    "name": "Hexs Maw",
+    "version": "v1.38.0",
+    "hp_values": [
+      15000,
+      27500,
+      17500,
+      30000
+    ],
+    "speed": 2.3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Hex%27s_Maw"
+  },
+  "Super Soldier Ducky": {
+    "name": "Super Soldier Ducky",
+    "version": "v1.61.0",
+    "hp_values": [
+      3500,
+      1000
+    ],
+    "speed": 4,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "duck"
+    ],
+    "link": "https://tds.wiki/w/Super_Soldier_Ducky"
+  },
+  "Null Necromancer": {
+    "name": "Null Necromancer",
+    "version": "v1.79.0",
+    "hp_values": [
+      25000,
+      50000
+    ],
+    "speed": 3,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "null"
+    ],
+    "link": "https://tds.wiki/w/Null_Necromancer"
+  },
+  "Hex Minion": {
+    "name": "Hex Minion",
+    "version": "v1.38.0",
+    "hp_values": [
+      12,
+      16
+    ],
+    "speed": 7,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Hex_Minion"
+  },
+  "Frankenstein": {
+    "name": "Frankenstein",
+    "version": "v1.9.0g",
+    "hp_values": [
+      2800,
+      2100
+    ],
+    "speed": 1.75,
+    "hidden": 0,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Frankenstein_(Lunar_Overture)"
+  },
+  "Cursed Horror": {
+    "name": "Cursed Horror",
+    "version": "v1.39.0",
+    "hp_values": [
+      300,
+      700
+    ],
+    "speed": 5,
+    "hidden": -1,
+    "flying": 1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Cursed_Horror"
+  },
+  "Jack-o-Bot": {
+    "name": "Jack-o-Bot",
+    "version": "v1.9.0g",
+    "hp_values": [
+      500000
+    ],
+    "speed": 0.7,
+    "hidden": -1,
+    "flying": -1,
+    "ghost": -1,
+    "lead": -1,
+    "race": [
+      "machine",
+      "monster"
+    ],
+    "link": "https://tds.wiki/w/Jack-o-Bot"
+  }
+}

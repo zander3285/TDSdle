@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TDS-dle</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="header-inner">
+
+        <a href="#" class="logo">
+            <span class="logo-mark">T</span>
+            <span>TDS<span class="logo-accent">-dle</span></span>
+        </a>
+
+        <div class="header-date" id="daily-date">
+            DAILY CHALLENGE
+        </div>
+
+    </div>
+</header>
+
+
+<main class="main" id="game">
+
+    <section class="intro">
+
+        <div class="eyebrow">
+            <span class="status-dot"></span>
+            DAILY ENEMY CHALLENGE
+        </div>
+
+        <h1>GUESS THE <span>ENEMY.</span></h1>
+
+        <p class="subtitle">
+            Identify the Tower Defense Simulator enemy.
+            Every guess reveals how close you are.
+        </p>
+
+        <div class="attempt-counter">
+            <span>ATTEMPTS</span>
+            <strong id="attempt-count">0</strong>
+        </div>
+
+    </section>
+
+
+    <section class="game-panel">
+
+        <div class="search-section">
+
+            <div class="mode-switch" aria-label="Game mode">
+                <button id="daily-mode-button" class="mode-button active" type="button">DAILY</button>
+                <button id="infinite-mode-button" class="mode-button" type="button">INFINITE</button>
+            </div>
+
+            <label for="enemy-input">ENTER ENEMY NAME</label>
+
+            <div class="search-row">
+                <div class="search-wrapper">
+
+                    <input
+                        type="text"
+                        id="enemy-input"
+                        list="enemy-options"
+                        placeholder="e.g. Fallen King..."
+                        autocomplete="off"
+                    >
+                    <div id="autocomplete-list" class="autocomplete-list"></div>
+                </div>
+
+                <button id="guess-button" type="button">
+                    GUESS <span>→</span>
+                </button>
+                
+
+            </div>
+
+            <div class="search-info">
+                <p class="search-hint">
+                    Type an enemy name and submit your guess.
+                </p>
+                <p id="guess-status" class="guess-status"></p>
+            </div>
+
+        </div>
+
+
+        <div class="win-message" id="win-message" hidden>
+
+            <div class="win-icon">✓</div>
+
+            <div>
+                <h2>ENEMY IDENTIFIED!</h2>
+
+                <p>
+                    You found <strong id="win-enemy-name"></strong>
+                    in <strong id="win-attempts"></strong> attempts.
+                </p>
+                <button id="next-enemy-button" class="next-enemy-button" type="button" hidden>
+                    NEXT ENEMY →
+                </button>
+            </div>
+
+        </div>
+
+
+        <div class="table-wrapper">
+
+            <div class="table-heading">
+                <h2>YOUR GUESSES</h2>
+            </div>
+
+
+            <div class="table-scroll">
+
+                <table id="guess-table">
+
+                    <thead>
+                        <tr>
+                            <th>IMAGE</th>
+                            <th>VERSION</th>
+                            <th>HP</th>
+                            <th>SPEED</th>
+                            <th>HIDDEN</th>
+                            <th>FLYING</th>
+                            <th>GHOST</th>
+                            <th>LEAD</th>
+                            <th>RACE</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="guess-results">
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+            <div class="empty-state" id="empty-state">
+
+                <div class="empty-icon">?</div>
+
+                <p>No guesses yet</p>
+
+                <span>Your attempts will appear here.</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="countdown-section">
+
+        <div class="countdown-label">
+            NEXT ENEMY IN
+        </div>
+
+        <div class="countdown" id="countdown">
+            00:00:00
+        </div>
+
+        <p>New enemy every day at 00:00 GMT</p>
+
+    </section>
+
+
+    <section class="instructions" id="how-to-play">
+
+        <div class="section-label">HOW IT WORKS</div>
+
+        <h2>FIND THE ENEMY</h2>
+
+        <div class="rules-grid">
+
+            <div class="rule-card">
+                <span class="rule-number">01</span>
+                <h3>Make a guess</h3>
+                <p>Enter the name of any enemy from Tower Defense Simulator.</p>
+            </div>
+
+            <div class="rule-card">
+                <span class="rule-number">02</span>
+                <h3>Check the clues</h3>
+                <p>Compare the revealed stats with the daily enemy.</p>
+            </div>
+
+            <div class="rule-card">
+                <span class="rule-number">03</span>
+                <h3>Find the answer</h3>
+                <p>Use the clues to narrow down your next guess.</p>
+            </div>
+
+        </div>
+
+
+        <div class="legend">
+
+            <div class="legend-item">
+                <span class="legend-color correct"></span>
+                <span>Equal</span>
+            </div>
+
+            <div class="legend-item">
+                <span class="legend-color match"></span>
+                <span>Match</span>
+            </div>
+
+            <div class="legend-item">
+                <span class="legend-color intersects"></span>
+                <span>Intersects</span>
+            </div>
+
+            <div class="legend-item">
+                <span class="legend-color incorrect"></span>
+                <span>No / Higher / Lower</span>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer class="footer">
+
+    <span>TDS-dle</span>
+
+    <span>Not affiliated with Paradoxum Games.</span>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
