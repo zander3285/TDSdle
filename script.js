@@ -62,7 +62,7 @@ const versionsSorted = ["BETA v1.0.0", "BETA v1.0.1",
     "v1.14.0", "v1.14.0a", "v1.14.0b", 
     "v1.15.0", "v1.15.0a", "v1.15.0b", "v1.15.0c", "v1.15.0d", "v1.15.0e", 
     "v1.16.0", "v1.16.0a", "v1.16.0b", "v1.16.0c", "v1.16.0d", "v1.16.0e", 
-    "v1.17.0", "v1.17.0a", "v1.17.0b", //??
+    "v1.17.0", "v1.17.0a", "v1.17.0b",
     "v1.17.2", "v1.17.2a", "v1.17.2b", 
     "v1.18.0", "v1.18.0a", "v1.18.0b", "v1.18.0c", "v1.18.0d", "v1.18.4", "v1.18.4a", "v1.18.4b", "v1.18.4c", "v1.18.6", 
     "v1.19.0", "v1.19.0a", "v1.19.1", "v1.19.1a", "v1.19.2", "v1.19.2a", "v1.19.2b", 
@@ -94,7 +94,7 @@ const versionsSorted = ["BETA v1.0.0", "BETA v1.0.1",
     "v1.45.0", "v1.45.1", "v1.45.1a", "v1.45.1b", "v1.45.1c", "v1.45.1d", "v1.45.1e", 
     "v1.46.0", "v1.46.1", "v1.46.2", "v1.46.3", "v1.46.4", "v1.46.5", "v1.46.6", "v1.46.6a", "v1.46.7", "v1.46.8",
     "v1.47.0", "v1.47.1", "v1.47.1a", "v1.47.2", "v1.47.3", "v1.47.4", "v1.47.5", "v1.47.5a", "v1.47.5b", "v1.47.5c", "v1.47.6", "v1.47.6a", "v1.47.6b", "v1.47.6c", 
-    "v1.48.1a", "v1.48.1", //??
+    "v1.48.1", "v1.48.1a",
     "v1.49.0", "v1.49.1", "v1.49.2", 
     "v1.50.0", "v1.50.0a", "v1.50.0b", "v1.50.1", "v1.50.1a", "v1.50.2", "v1.50.3", "v1.50.4", "v1.50.5", "v1.50.6", "v1.50.7", "v1.50.8", "v1.50.9", 
     "v1.51.0", "v1.51.0a", "v1.51.1", "v1.51.1a", 
@@ -155,7 +155,7 @@ const versionsSorted = ["BETA v1.0.0", "BETA v1.0.1",
     "v2.14.0", "v2.14.1", "v2.14.2", 
     "v2.15.0", 
     "v2.16.0", 
-    "v2.17.3", "v2.17.2", "v2.17.1", "v2.17.0a", "v2.17.0", //?? reverse order?
+    "v2.17.0", "v2.17.0a", "v2.17.1", "v2.17.2", "v2.17.3",
     "v2.18.2", "v2.18.1", "v2.18.0", 
     "v2.19.1", "v2.19.0a", "v2.19.0", 
     "v2.20.5a", "v2.20.5", "v2.20.4", "v2.20.3", "v2.20.2", "v2.20.1", "v2.20.0a", "v2.20.0", 
@@ -517,17 +517,15 @@ function startNextInfiniteRound() {
 
 async function initGame() {
     try {
-        const [enemiesResponse, imagesResponse] = await Promise.all([
-            fetch("data/enemies.json"),
-            fetch("data/enemy_images.json")
+        const [enemiesResponse] = await Promise.all([
+            fetch("data/enemies.json")
         ]);
 
-        if (!enemiesResponse.ok || !imagesResponse.ok) {
+        if (!enemiesResponse.ok) {
             throw new Error("Failed to load JSON files");
         }
 
         enemies = await enemiesResponse.json();
-        enemyImages = await imagesResponse.json();
 
         if (Object.keys(enemies).length === 0) {
             throw new Error("Enemy database is empty");
@@ -653,7 +651,7 @@ function addGuessToTable(user, result) {
     const imageCell = document.createElement("td");
     imageCell.className = "image-cell";
 
-    const imageUrl = enemyImages[user.name];
+    const imageUrl = user.image;
     const wikiUrl = user.link;
 
     const link = document.createElement("a");
@@ -736,7 +734,6 @@ function addGuessToTable(user, result) {
     const cells = row.querySelectorAll("td");
 
     cells.forEach((cell, index) => {
-        // Запоминаем итоговый цвет клетки из существующих CSS-стилей
         const resultColor = getComputedStyle(cell).backgroundColor;
 
         const delay = (index-1) * 500;
@@ -812,15 +809,15 @@ function setupAutocomplete() {
     function showSuggestions() {
         const query = input.value.trim().toLowerCase();
 
-        // Не показываем подсказки, если поле пустое
+        
         if (!query) {
             hideList();
             return;
         }
 
-        // Ищем совпадения
+        
         const matches = names
-        .filter(name => name.toLowerCase().includes(query))
+        .filter(name => name.toLowerCase().includes(query) && !guessedEnemies.has(name))
         .sort((a, b) => {
             const aStarts = a.toLowerCase().startsWith(query);
             const bStarts = b.toLowerCase().startsWith(query);
@@ -844,7 +841,6 @@ function setupAutocomplete() {
             item.textContent = name;
 
             item.addEventListener("mousedown", event => {
-                // Не даём input потерять фокус до выбора
                 event.preventDefault();
 
                 input.value = name;
@@ -861,7 +857,6 @@ function setupAutocomplete() {
     input.addEventListener("input", showSuggestions);
 
     input.addEventListener("blur", () => {
-        // Небольшая задержка позволяет выбрать подсказку
         setTimeout(hideList, 100);
     });
 
@@ -900,7 +895,7 @@ function updateTimer() {
 
     if (gameMode === "daily") {
         document.getElementById("daily-date").textContent =
-            `DAILY CHALLENGE · ${getDate()}`;
+            `DAILY CHALLENGE · ${getDate().slice(0, -14)}`;
     }
 }
 
